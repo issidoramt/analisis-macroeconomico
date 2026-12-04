@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Medio Ambiente 2026 · Pagos vs Ley de Presupuestos</title>
+<style>
+:root{--p1:#F4B8B8;--p2:#F9CCC6;--p3:#F9DBD6;--g1:#A9B59E;--g2:#7A9668;--g3:#5A7549;--g4:#34502A;--p0:#E4707A;--g5:#1F3318;--bg:#FEF6F4;--ink:#22331c;--card:#fff;--line:#d9c3bd;--mut:#4c5e44}
+@media (prefers-color-scheme:dark){:root{--bg:#16210f;--ink:#f6e6e2;--card:#22331c;--line:#4a6040;--mut:#c9d6c0;--p3:#2c3f24;--p2:#34502A}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,sans-serif}
+h1,h2,h3{font-family:Georgia,"Iowan Old Style",serif;line-height:1.15;margin:.2em 0}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);color:var(--g4)}@media(prefers-color-scheme:dark){h2{color:var(--p1)}}
+:focus-visible{outline:3px solid var(--g4);outline-offset:2px;box-shadow:0 0 0 5px var(--p1)}
+nav{position:sticky;top:0;z-index:20;background:var(--g5);border-bottom:3px solid var(--p0);display:flex;gap:2px;overflow-x:auto;padding:6px 10px}
+nav a{color:#fff;text-decoration:none;padding:8px 12px;border-radius:99px;white-space:nowrap;font-size:.9rem}
+nav a:hover{background:var(--g3)}nav button{margin-left:auto}
+.hero{background:linear-gradient(180deg,#F4B8B8,#F9CCC6 45%,#F9DBD6);padding:clamp(24px,5vw,56px) 5vw 250px;position:relative;overflow:hidden}.land{position:absolute;left:0;bottom:0;width:100%;height:260px}.hero .in{position:relative;z-index:2}.condor{animation:fly 38s linear infinite}@keyframes fly{from{transform:translateX(-160px)}to{transform:translateX(1360px)}}.sway{transform-box:fill-box;transform-origin:bottom;animation:sway 4s ease-in-out infinite alternate}@keyframes sway{to{transform:rotate(5deg)}}.wv{stroke-dasharray:14 12;animation:flow 3s linear infinite}@keyframes flow{to{stroke-dashoffset:-52}}
+.hero .in{max-width:1100px;margin:auto;background:rgba(254,246,244,.93);color:#22331c;border-radius:28px;padding:clamp(18px,4vw,44px);box-shadow:0 20px 50px #34502a55;transform:translateY(0);animation:up .9s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{opacity:0;transform:translateY(40px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.hero h1{font-size:clamp(2rem,6vw,4rem);color:var(--g4)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:20px 0}
+.kpi{background:var(--g4);color:#fff;border-radius:18px;padding:14px 16px}.kpi:nth-child(2){background:var(--g3)}.kpi:nth-child(3){background:#9a4a4a}.kpi:nth-child(4){background:#6b4b4b}
+.kpi b{display:block;font:700 clamp(1.3rem,3vw,2rem)/1.1 Georgia,serif}.kpi span{font-size:.85rem;opacity:.92}
+main{padding:0}
+section.band{padding:64px max(5vw,calc((100vw - 1100px)/2)) 250px;overflow:hidden;margin-top:-40px;border-radius:44px 44px 0 0;position:relative;color:var(--bc);box-shadow:0 -10px 24px #1f331833}
+section.band h2{color:var(--h);font-size:clamp(1.8rem,5vw,2.8rem);border-bottom:4px dashed var(--h);padding-bottom:6px;display:inline-block}
+section.band>.note{color:var(--bc);opacity:.92}
+.b1{--bc:#22331c;--h:#34502A;background:#F9CCC6}.b2{--bc:#fff;--h:#F9CCC6;background:#34502A}.b3{--bc:#22331c;--h:#1F3318;background:#F4B8B8}.b4{--bc:#fff;--h:#F9DBD6;background:#5A7549}.b5{--bc:#22331c;--h:#34502A;background:#F9DBD6}.b6{--bc:#fff;--h:#F4B8B8;background:#1F3318}
+.band .card,.band details{color:var(--ink)}.band .warn{color:#22331c}
+.kpi{box-shadow:0 6px 0 #0004}.kpi:nth-child(1){background:var(--g5)}.kpi:nth-child(3){background:var(--p0)}
+button{box-shadow:0 3px 0 #0003}.card{border-width:2px;border-color:var(--g3)}
+.ia-banner{display:flex;gap:10px;align-items:center;background:var(--g5);color:#fff;padding:10px 14px;border-radius:14px;margin-top:10px;font-size:.9rem}.ia-banner a{color:var(--p1)}
+blockquote{margin:8px 0;padding:12px 16px;border-left:8px solid var(--p0);background:var(--p3);color:#22331c;border-radius:0 14px 14px 0;font-family:Georgia,serif;font-size:1.05rem}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:18px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:8px 0}
+label{font-size:.85rem;font-weight:600;display:flex;flex-direction:column;gap:3px}
+input,select,button{font:inherit;padding:8px 10px;border-radius:10px;border:1.5px solid var(--g3);background:var(--card);color:var(--ink)}
+button{cursor:pointer;background:var(--g4);color:#fff;border-color:var(--g4)}button.alt{background:var(--p2);color:#22331c;border-color:var(--g3)}button:hover{filter:brightness(1.12)}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.9rem;font-variant-numeric:tabular-nums}
+th,td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child,td.l,th.l{text-align:left}
+th{background:var(--p2);color:#22331c;position:sticky;top:0}th button{all:unset;cursor:pointer;font-weight:700;padding:2px 4px;border-radius:6px}th button:focus-visible{outline:3px solid var(--g4)}
+tr.sel td{background:var(--p1);color:#22331c;font-weight:700}tr.dom td:first-child::before{content:"★ "}
+tbody tr{cursor:pointer}tbody tr:hover td{background:var(--p3);color:#22331c}
+.bars{display:grid;gap:6px}.bar{all:unset;display:grid;grid-template-columns:minmax(90px,170px) 1fr;gap:8px;align-items:center;cursor:pointer;padding:3px;border-radius:10px;font-size:.82rem}
+.bar:focus-visible{outline:3px solid var(--g4)}.bar .t{height:26px;background:var(--p3);border-radius:8px;position:relative;overflow:hidden;border:1px solid var(--line)}
+.bar .f{height:100%;background:var(--g2);transition:width .5s;border-radius:7px;background-image:repeating-linear-gradient(135deg,transparent 0 6px,#ffffff30 6px 9px)}
+.bar .v{position:absolute;right:6px;top:3px;font-weight:700;color:#22331c;text-shadow:0 0 4px #fff}
+.bar[aria-pressed=true]{background:var(--p1);color:#22331c;outline:2px solid var(--g4)}.bar[aria-pressed=true] .f{background:var(--g4)}
+.dim .bar:not([aria-pressed=true]){opacity:.55}
+.note{font-size:.85rem;color:var(--mut)}.warn{border-left:6px solid var(--p1);background:var(--p3);color:#22331c;padding:10px 14px;border-radius:10px;margin:10px 0}
+.empty{padding:14px;background:var(--p3);color:#22331c;border-radius:10px;font-weight:600}
+.pill{display:inline-block;padding:2px 10px;border-radius:99px;background:var(--g4);color:#fff;font-size:.78rem}
+.ok{color:#1f6a2a;font-weight:700}@media(prefers-color-scheme:dark){.ok{color:#9be3a4}}
+details{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:10px 16px;margin:10px 0}summary{cursor:pointer;font-weight:700}
+pre{background:#1d2b17;color:#e9f1e3;padding:12px;border-radius:12px;overflow:auto;font-size:.78rem;max-height:340px}
+.meter{position:relative;height:30px;background:var(--p3);border:1px solid var(--line);border-radius:10px;margin:6px 0}
+.meter i{position:absolute;inset:0 auto 0 0;background:var(--g3);border-radius:9px 0 0 9px;transition:width .4s}.meter u{position:absolute;top:-5px;bottom:-5px;width:3px;background:#b03a3a}
+.meter em{position:absolute;right:8px;top:3px;font-style:normal;font-weight:700;color:#22331c;text-shadow:0 0 4px #fff}
+footer{background:var(--g4);color:#fff;padding:24px 5vw;text-align:center}footer a{color:var(--p1)}
+@media(max-width:600px){.bar{grid-template-columns:1fr}table{font-size:.8rem}}
+.sr{position:absolute;left:-9999px}
+html,body{overflow-x:hidden}.land{bottom:44px}.hero{background:linear-gradient(#34502A,#34502A) bottom/100% 60px no-repeat,linear-gradient(180deg,#F4B8B8,#F9CCC6 45%,#F9DBD6)!important;padding-bottom:300px}.kpi b{font-size:clamp(1.1rem,2.3vw,1.6rem)!important}.kpi b{overflow-wrap:anywhere}.kpis{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}@media(max-width:600px){.kpi b{font-size:1.25rem}.hero{padding-bottom:200px}}
+.deco,.deco-top{position:absolute;left:0;width:100%;pointer-events:none;z-index:0}.deco{bottom:46px;height:220px}.deco-top{top:20px;height:120px}section.band>*:not(svg){position:relative;z-index:1}.drift{animation:drift var(--d,40s) linear infinite}@keyframes drift{from{transform:translateX(-260px)}to{transform:translateX(1460px)}}
+
+.card{transition:transform .25s,box-shadow .25s}.card:hover{box-shadow:0 8px 0 #1f33181f;transform:translateY(-2px)}.kpi{transition:transform .25s}.kpi:hover{transform:rotate(-1.5deg) scale(1.05)}
+#tip{position:fixed;z-index:99;pointer-events:none;background:#1F3318;color:#fff;border:2px solid #F4B8B8;border-radius:12px;padding:8px 12px;font-size:.82rem;max-width:250px;opacity:0;transition:opacity .15s;box-shadow:0 8px 20px #0005}
+.bars .bar .f{display:block;width:0;transition:width 1s cubic-bezier(.2,.8,.2,1) var(--dl,0ms)}.bars.in .bar .f{width:var(--w)}
+.bar{transition:transform .2s,background .2s}.bar:hover{transform:translateX(4px);background:var(--p3);color:#22331c}.bar:hover .t{box-shadow:0 4px 0 #0003}
+.bar[aria-pressed=true] .f{animation:pulse 1.6s ease-in-out infinite}@keyframes pulse{50%{filter:brightness(1.35)}}
+.arc{stroke-dasharray:0 var(--c);transition:stroke-dasharray 1.1s cubic-bezier(.2,.8,.2,1) var(--dl,0ms),stroke-width .2s;cursor:pointer}#donut.in .arc{stroke-dasharray:var(--l) calc(var(--c) - var(--l))}.arc:hover{stroke-width:34px}
+.pb{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);transition:transform .9s cubic-bezier(.2,.8,.2,1) var(--dl,0ms)}#pareto.in .pb{transform:scaleY(1)}.pb:hover{filter:brightness(1.3)}
+.pl{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.6s ease .5s}#pareto.in .pl{stroke-dashoffset:0}
+.pd{transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .4s var(--dl,0ms);cursor:pointer}#pareto.in .pd{transform:scale(1)}#pareto.in .pd:hover{transform:scale(1.6)}
+.rrow{display:grid;grid-template-columns:minmax(120px,210px) 1fr;gap:10px;align-items:center;margin:8px 0 30px}.rl{background:none;border:0;box-shadow:none;color:var(--ink);text-align:left;padding:2px;font-size:.85rem}.rrow.sel .rl{font-weight:800;text-decoration:underline}
+.rt{position:relative;height:34px;background:var(--p3);border:1px solid var(--line);border-radius:10px}.rf{position:absolute;inset:0 auto 0 0;width:0;background:var(--g3) repeating-linear-gradient(135deg,transparent 0 6px,#ffffff30 6px 9px);border-radius:9px 0 0 9px;transition:width 1.3s cubic-bezier(.2,.8,.2,1)}#rateChart.in .rf{width:var(--w)}
+.rt em{position:absolute;left:8px;top:6px;font-style:normal;font-weight:700;color:#fff;text-shadow:0 0 3px #000}.rt u{position:absolute;top:-6px;bottom:-6px;width:0;text-decoration:none;transition:left .4s}.m75{left:75%;border-left:3px dashed #b03a4a}.mt{left:var(--m,75%);border-left:3px solid var(--ink)}
+.rt u s{position:absolute;white-space:nowrap;font-size:.72rem;font-weight:700;text-decoration:none;transform:translateX(-50%);color:var(--ink)}.m75 s{top:-20px;color:#b03a4a}.mt s{bottom:-20px}
+.eg{display:grid;grid-template-columns:110px 1fr;gap:10px;align-items:center;margin:6px 0}.et{position:relative;height:30px;background:var(--p3);border:1px solid var(--line);border-radius:9px;overflow:hidden}.et i{position:absolute;inset:0 auto 0 0;width:0;background:var(--g4);transition:width .7s cubic-bezier(.2,.8,.2,1);animation:grow 1.2s both;transform-origin:left}.et i.alt{background:var(--p0)}.et b{position:absolute;right:8px;top:4px;color:#22331c;text-shadow:0 0 4px #fff}@keyframes grow{from{transform:scaleX(0)}}
+.dnum{font-size:1.2rem;font-weight:700}.dnum output{font:700 1.7rem Georgia,serif;color:var(--p0)}.es{display:flex;height:24px;border-radius:9px;overflow:hidden;border:1px solid var(--line)}.es i{display:block;transition:width .6s}#s1{background:var(--g4)}#s2{background:var(--g2)}#s3{background:var(--p0)}#s4{background:var(--p1)}
+
+:root{--tx1:radial-gradient(#A9B59E 1.2px,transparent 1.7px) 0 0/8px 8px,#34502A;--tx2:repeating-linear-gradient(135deg,#5A7549 0 6px,#9bb88a 6px 9px);--tx3:radial-gradient(circle at 50% 100%,transparent 4px,#ffffff77 5px,transparent 6.5px) 0 0/12px 8px,#7A9668;--tx4:repeating-linear-gradient(45deg,transparent 0 5px,#ffffff77 5px 6px),repeating-linear-gradient(-45deg,transparent 0 5px,#ffffff77 5px 6px),#E4707A}
+.bar .f.c1,.et i.c1,.sw.c1{background:var(--tx1)}.bar .f.c2,.sw.c2{background:var(--tx2)}.bar .f.c3,.sw.c3{background:var(--tx3)}.bar .f.c4,.et i.c4,.sw.c4{background:var(--tx4)}
+.sw{display:inline-block;width:20px;height:14px;border-radius:4px;vertical-align:middle;border:1px solid #1F3318}
+.bars .bar .f{position:relative;overflow:hidden;border-radius:99px;box-shadow:inset 0 -5px 0 #0002,inset 0 4px 0 #fff4}.bar .t{border-radius:99px;height:32px}
+.bars .bar .f::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,#ffffffaa 50%,transparent 70%);transform:translateX(-130%);animation:shine 3.8s ease-in-out infinite;animation-delay:var(--dl,0ms)}
+@keyframes shine{0%,60%{transform:translateX(-130%)}100%{transform:translateX(130%)}}
+.bar .f.c1,.bar .f.c3{animation:dots 5s linear infinite}@keyframes dots{to{background-position:24px 0,0 0}}
+.bar[aria-pressed=true] .t{box-shadow:0 0 0 3px #1F3318,0 0 18px #E4707A}.bar .v{font-size:.85rem}
+.ringo{transform-box:fill-box;transform-origin:center;animation:spin 40s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.arc{filter:drop-shadow(0 3px 3px #0003)}
+.pa{opacity:0;transition:opacity 1.2s ease 1s}#pareto.in .pa{opacity:1}.pl{filter:drop-shadow(0 0 5px #E4707A)}
+.ping{fill:none;stroke:#E4707A;stroke-width:3;transform-box:fill-box;transform-origin:center;animation:ping 1.8s ease-out infinite}@keyframes ping{from{transform:scale(1);opacity:1}to{transform:scale(2.6);opacity:0}}
+.bb{animation:bob var(--fd,4s) ease-in-out infinite alternate}@keyframes bob{to{transform:translateY(var(--fl,5px))}}
+.bp{transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .8s cubic-bezier(.3,1.6,.5,1) var(--dl,0ms),opacity .3s;cursor:pointer}#bubbleCard.in .bp{transform:scale(1)}#bubbleCard.in .bp:hover{transform:scale(1.14)}.off .bp{opacity:.12;pointer-events:none}.bp:focus-visible{outline:3px solid #1F3318;outline-offset:3px}
+.gg{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}.gauge{background:var(--p3);color:var(--ink);border:2px solid var(--line);border-radius:20px;padding:8px 8px 10px;cursor:pointer;transition:transform .25s,box-shadow .25s,border-color .25s}.gauge:hover{transform:translateY(-5px) rotate(-.8deg)}.gauge.sel{border-color:var(--g4);box-shadow:0 0 0 3px var(--p1),0 8px 0 #1f331833}
+.gout{transform-box:view-box;transform-origin:100px 110px;animation:spin 25s linear infinite;animation-direction:reverse}.gauge svg{width:100%;display:block}.gtx{font:700 20px Georgia,serif;fill:currentColor}.gl{display:flex;flex-direction:column;text-align:center;font-size:.78rem;gap:2px}
+.gfill{stroke-dasharray:0 100;transition:stroke-dasharray 1.6s cubic-bezier(.2,.8,.2,1)}#rateChart.in .gfill{stroke-dasharray:var(--r,0) 100}
+.gneedle{transform:rotate(-90deg);transform-origin:100px 110px;transition:transform 1.8s cubic-bezier(.3,1.6,.5,1)}#rateChart.in .gneedle{transform:rotate(var(--na,-90deg))}
+.m75{transform:rotate(45deg);transform-origin:100px 110px}.mmeta{transform:rotate(var(--ma,45deg));transform-origin:100px 110px;transition:transform .5s cubic-bezier(.3,1.5,.5,1)}
+.edw{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-top:8px}.edw svg{width:150px;color:var(--ink)}.ed{transition:stroke-dasharray .8s ease,stroke-dashoffset .8s ease}
+.et i{box-shadow:inset 0 -5px 0 #0002}.eg{margin:8px 0}
+.mini{width:100%;display:block;margin:4px 0 8px}.mini .m{transform-box:fill-box;transform-origin:left;transform:scaleX(0);transition:transform 1.1s cubic-bezier(.2,.8,.2,1) var(--dl,0ms)}#hl.in .m{transform:scaleX(1)}
+.mini .mv{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);transition:transform 1s cubic-bezier(.3,1.4,.5,1) var(--dl,0ms)}#hl.in .mv{transform:scaleY(1)}
+.mr{stroke-dasharray:0 100;transition:stroke-dasharray 1.6s ease .3s}#hl.in .mr{stroke-dasharray:var(--l) 100}
+</style></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<pattern id="pat1" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#34502A"/><circle cx="2" cy="2" r="1.3" fill="#A9B59E"/><circle cx="6" cy="6" r="1.3" fill="#A9B59E"/></pattern>
+<pattern id="pat2" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#5A7549"/><path d="M-2 2L2-2M0 8L8 0M6 10L10 6" stroke="#F9DBD6" stroke-opacity=".6" stroke-width="1.8"/></pattern>
+<pattern id="pat3" width="12" height="8" patternUnits="userSpaceOnUse"><rect width="12" height="8" fill="#7A9668"/><path d="M0 4Q3 0 6 4T12 4" stroke="#fff" stroke-opacity=".6" stroke-width="1.5" fill="none"/></pattern>
+<pattern id="pat4" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#E4707A"/><path d="M0 0L8 8M8 0L0 8" stroke="#fff" stroke-opacity=".5" stroke-width="1"/></pattern>
+<linearGradient id="gg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#E4707A"/><stop offset=".5" stop-color="#F4B8B8"/><stop offset=".75" stop-color="#7A9668"/><stop offset="1" stop-color="#34502A"/></linearGradient>
+<linearGradient id="ga" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#E4707A" stop-opacity=".6"/><stop offset="1" stop-color="#E4707A" stop-opacity="0"/></linearGradient></defs></svg>
+<nav aria-label="Secciones">
+<a href="#inicio">Inicio</a><a href="#min">Ministerio</a><a href="#ia">Institución A</a><a href="#ley">Pagos y ley</a><a href="#macro">Escenario y macro</a><a href="#hall">Hallazgos</a><a href="#datos">Datos y método</a><a href="#iaLog">🤖 Uso de IA</a>
+<button class="alt" id="reset" type="button">↺ Restablecer todo</button></nav>
+<header class="hero" id="inicio"><div class="in">
+<p class="note">Desafío Macroeconomía I · UCN Ciencias Empresariales</p>
+<h1>Ministerio del Medio Ambiente 2026: ¿cuánto se ha pagado frente a lo que autorizó la Ley?</h1>
+<p><b>Partida 25</b> · Ley N° 21.796 de Presupuestos 2026 (partida: <span id="hLey"></span> miles de $, PDF p. 1112) · Pagos del CSV de Presupuesto Abierto, año 2026. <b>Descarga del CSV: 03-12-2026 · Corte de pagos: 31-10-2026</b>.</p>
+<p><b>Integrantes:</b> Josefa Cortes · Isidora Mundaca · Francisca Sáez</p>
+<div class="kpis" id="kpis"></div>
+<p id="concl"></p>
+<div class="ia-banner">🤖 <span><b>Declaración de uso de IA:</b> este recurso se diseñó y programó con apoyo de Claude (Anthropic). Detalle y comprobaciones en <a href="#iaLog">Uso de IA</a>.</span></div>
+<div class="warn"><b>Ojo:</b> los pagos no son gasto devengado y la ley es presupuesto inicial. Una tasa no prueba por sí sola eficiencia ni atraso.</div>
+</div><svg class="land" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><path id="pine" d="M0 0L14 34H-14ZM0 16L18 54H-18ZM0 32L22 76H-22Z"/><g id="cop"><path d="M0 0C-6-20 4-34 10-44" stroke="#34502A" stroke-width="3" fill="none"/><ellipse cx="-6" cy="-14" rx="9" ry="4" fill="#5A7549" transform="rotate(-30 -6 -14)"/><path d="M10-44C0-48-6-34-2-26C4-30 12-30 18-26C20-34 18-42 10-44Z" fill="#E4707A" stroke="#8f2f3b" stroke-width="1.5"/></g></defs>
+<circle cx="980" cy="105" r="52" fill="#E4707A" opacity=".9"/><circle cx="980" cy="105" r="72" fill="#F4B8B8" opacity=".5"/>
+<path d="M0 165L140 70 240 140 380 40 520 150 660 80 800 150 940 60 1080 140 1200 90V260H0Z" fill="#A9B59E"/>
+<path d="M380 40L350 72 372 66 392 78 410 70Z M940 60L915 90 935 84 952 95 970 86Z M140 70L118 94 138 90 156 98Z" fill="#fff"/>
+<path d="M0 205L180 122 320 192 500 112 700 205 900 132 1200 205V260H0Z" fill="#7A9668"/>
+<path d="M600 205C690 205 700 205 700 205C650 225 705 238 690 260H560C610 238 560 222 600 205Z" fill="#F9DBD6" stroke="#fff" stroke-width="2"/><path class="wv" d="M610 225C640 228 600 240 625 255" stroke="#E4707A" stroke-width="3" fill="none"/>
+<path d="M0 232C200 192 400 242 600 222 800 202 1000 242 1200 216V260H0Z" fill="#5A7549"/>
+<path d="M0 252C300 226 500 256 800 241 1000 233 1100 251 1200 241V260H0Z" fill="#34502A"/>
+<g fill="#34502A"><use href="#pine" transform="translate(70 170) scale(.9)"/><use href="#pine" transform="translate(120 182) scale(.7)"/><use href="#pine" transform="translate(1090 168) scale(1)"/><use href="#pine" transform="translate(1140 180) scale(.75)"/><use href="#pine" transform="translate(420 190) scale(.6)"/></g>
+<g fill="#1F3318"><use href="#pine" transform="translate(30 215) scale(1.1)"/><use href="#pine" transform="translate(1170 212) scale(1.1)"/><use href="#pine" transform="translate(880 225) scale(.8)"/></g>
+<g class="sway"><use href="#cop" transform="translate(330 250)"/></g><g class="sway"><use href="#cop" transform="translate(360 254) scale(.8)"/></g><g class="sway"><use href="#cop" transform="translate(790 252) scale(1.1)"/></g>
+<g transform="translate(205 232)" fill="#5a3a3a" stroke="#5a3a3a"><ellipse cx="0" cy="0" rx="26" ry="11" stroke="none"/><path d="M18-4L30-24 40-22 38-14 28-2Z" stroke="none"/><path d="M-14 8V28M-6 9V28M8 9V28M16 7V28" stroke-width="3"/><path d="M34-24L30-40M34-24L44-38M30-40L24-44M44-38L50-42" stroke-width="2.5" fill="none"/></g>
+<g class="condor" transform="translate(0 60)"><path d="M0 0C20-14 40-14 60 0 80-14 100-14 120 0 100-6 80-4 60 8 40-4 20-6 0 0Z" fill="#1F3318"/></g>
+</svg></header>
+<main>
+<section id="min" class="band b1"><h2>🌿 Explorador del ministerio (Nivel 1)</h2>
+<p class="note">Universo: <b>los 4 capítulos de la partida 25</b>; denominador de participaciones = pagos ministeriales totales (<span id="tot1"></span>). Haz clic en una barra o fila para destacarla.</p>
+<div class="tools"><label>Buscar capítulo<input id="q1" type="search" placeholder="código o nombre"></label><button class="alt" id="clr1" type="button">Limpiar selección</button></div>
+<div class="grid"><div class="card"><h3>Pagos por capítulo</h3><div class="bars" id="bars1"></div></div>
+<div class="card"><h3>Participación en pagos ministeriales</h3><svg id="donut" viewBox="0 0 200 200" role="img" aria-label="Gráfico circular de participación por capítulo" style="max-width:260px;display:block;margin:auto"></svg><ul id="leg" class="note"></ul></div></div>
+<div class="card tw"><table id="t1"></table><div id="e1"></div></div>
+<div class="card" id="pareto"></div></section>
+
+<section id="ia" class="band b2"><h2>🦅 Explorador de la Institución A</h2>
+<p id="aRule" class="note"></p>
+<div class="tools"><label>Buscar área<input id="q2" type="search" placeholder="código o nombre"></label><label>Comparar con<select id="cmp"></select></label><button class="alt" id="clr2" type="button">Limpiar selección</button></div>
+<div class="grid"><div class="card"><h3>Pagos por área</h3><div class="bars" id="bars2"></div><div id="e2"></div></div>
+<div class="card"><h3>Comparación y pago promedio</h3><div id="cmpOut"></div></div></div>
+<div class="card" id="bubbleCard"><h3>Mapa de burbujas: tamaño = pagos de cada área</h3><p class="note">Cada burbuja es un área de la Institución A; flota, se agranda al pasar el mouse y se selecciona con clic. El buscador atenúa las que no coinciden.</p><svg id="bub" viewBox="0 0 640 330" role="group" aria-label="Burbujas de pagos por área" style="width:100%;border-radius:18px;background:radial-gradient(circle at 25% 20%,#F9DBD6,#F4B8B8 70%)"></svg></div>
+<div class="card tw"><table id="t2"></table></div>
+<div class="card" id="avg"></div></section>
+
+<section id="ley" class="band b3"><h2>💧 Pagos y ley</h2>
+<p class="note">Con corte al 31-10-2026 han transcurrido 10 de 12 meses (83,33 % del año); el 75 % es un referente del trabajo, no una norma ni un avance esperado según calendario. Ley en miles de $ (total GASTOS del capítulo, todos sus programas) ×1.000 = pesos. Tasa = pagos / ley en pesos. Referente de trabajo: 75,00 % (no lo fija la ley).</p>
+<div class="card tw"><table id="t3"></table></div>
+<div class="card"><h3>Meta porcentual interactiva</h3>
+<div class="tools"><label>Capítulo<select id="lc"></select></label>
+<label>Meta (%)<input id="lpn" type="number" min="0" max="100" step="0.01" value="75"></label>
+<label>Deslizador<input id="lp" type="range" min="0" max="100" step="0.01" value="75" aria-label="Meta porcentual"></label></div>
+<div id="meta"></div></div>
+<div class="card" id="rateChart"><h3>Tasa de pagos frente a la ley (animado)</h3><p class="note">Barra = tasa de pagos. Línea discontinua = referente 75 %. Línea sólida = tu meta. Pasa el mouse o haz clic en un capítulo.</p><div id="rateRows"></div></div></section>
+
+<section id="macro" class="band b4"><h2>⛰️ Escenario y análisis macro</h2>
+<div class="card"><h3>Escenario de pagos: alcanzar la meta del capítulo</h3><div id="esc"></div><div id="escChart" aria-live="polite"></div>
+<fieldset style="border:1.5px dashed var(--g3);border-radius:12px"><legend>Parámetros del multiplicador (opcionales; el sitio no los inventa)</legend>
+<div class="tools"><label>c: propensión marginal a consumir (0–1)<input id="pc" type="number" step="0.01" min="0" max="1"></label><label>t: tasa impositiva marginal (0–1)<input id="pt" type="number" step="0.01" min="0" max="1"></label><label>m: propensión a importar (0–1)<input id="pm" type="number" step="0.01" min="0" max="1"></label></div>
+<p class="note">Si los dejas vacíos, el resultado queda simbólico. Cualquier valor que ingreses es un supuesto tuyo, no un dato de las fuentes.</p></fieldset>
+<div id="mult"></div></div>
+<div class="grid" id="macroTxt"></div></section>
+
+<section id="hall" class="band b5"><h2>🌸 Hallazgos y conclusiones</h2><div class="grid" id="hl"></div><div class="card" id="tesis"></div></section>
+
+<section id="datos" class="band b6"><h2>🌲 Datos y método</h2>
+<div class="tools"><button id="dl" type="button">⬇ Descargar CSV final (8 columnas)</button><button class="alt" id="dlo" type="button">⬇ Descargar CSV original</button></div>
+<details open><summary>Fuentes, unidades y período</summary><ul>
+<li>Pagos: Presupuesto Abierto (<a href="https://presupuestoabierto.gob.cl/institutions/25">presupuestoabierto.gob.cl/institutions/25</a>), botón CSV, sin API. Unidad: pesos. Año 2026. <b>Fecha de descarga del CSV: 03-12-2026. Corte de pagos: 31-10-2026</b> (datos informados por el grupo; no verificables desde el archivo).</li>
+<li id="dlDecl"></li>
+<li>Ley N° 21.796 (<a href="https://www.dipres.gob.cl/597/articles-406493_doc_pdf.pdf">DIPRES</a>): miles de $. Páginas citadas = página del archivo PDF (la numeración impresa va 12 menos).</li>
+<li>Limpieza: partida 25 (36 filas, ya filtrada); se unificaron variantes de nombre de capítulo por código (SUBSECRETARIA→SUBSECRETARÍA; EVALUACION→EVALUACIÓN); agrupación por partida-capítulo-área sumando <code>count</code> y <code>sum</code>.</li></ul></details>
+<details open><summary>Validaciones V1–V5</summary><div class="tw"><table id="val"></table></div></details>
+<details open><summary>Tres comprobaciones y contrastes</summary><div class="tw"><table id="chk"></table></div></details>
+<details open id="iaLog"><summary>🤖 Declaración y registro de uso de IA</summary><ul>
+<li><b>Herramienta:</b> Claude (Anthropic), usada como apoyo para diseñar y programar este <code>index.html</code>, leer el CSV y el PDF de la ley, y redactar un borrador del análisis.</li>
+<li><b>Encargos (resumen):</b> (1) crear un recurso HTML interactivo según las instrucciones del desafío para el Ministerio del Medio Ambiente, con la paleta de colores del grupo; (2) aumentar el contraste y ambientarlo con plantas, animales, montañas y ríos; (3) incorporar integrantes, fechas de descarga y corte, la tesis propia del grupo y esta declaración.</li>
+<li><b>Qué aportó la IA:</b> estructura, estilos, código de cálculo y gráficos, transcripción de las cifras de la ley desde el PDF y el borrador de los textos macroeconómicos. <b>Qué aportó el grupo:</b> la tesis, las fechas de descarga y de corte, los integrantes y la revisión final.</li>
+<li><b>Errores detectados al ejecutar y corregidos:</b> una variable usada antes de definirse dejaba la página en blanco; el ranking salía en orden ascendente y mostraba 4 capítulos para el 80 % en vez de 3. Ambos se corrigieron y se volvió a probar.</li>
+<li><b>Comprobaciones:</b> suma, conversión de la ley a pesos y tasa en la tabla anterior; la suma y la tasa se recalcularon aparte con Python. <b>Contraste de interpretación:</b> «Oficina Central» se interpreta como área administrativa, no como destino final del gasto; se conserva como límite.</li>
+<li><b>Decisiones:</b> gráficos propios en HTML/SVG sin librerías externas (uso sin conexión); parámetros del multiplicador vacíos por defecto, sin inventar cifras; se unificaron solo los nombres de capítulo por código; Calefacción Sustentable se matizó porque la glosa detalla solo parte del monto; la tesis genérica de la IA se reemplazó por la del grupo.</li>
+<li><b>Revisión posterior (9 correcciones):</b> (1) los subt. 23 (prestaciones de seguridad social) pasaron de compras a transferencias; (2) el escenario separa ΔG (subt. 21–22), ΔI pública (subt. 29) y ΔTr (subt. 23–24); (3) se muestra la derivación del multiplicador de transferencias k<sub>T</sub> = c/[1 − c(1−t) + m]: la fórmula ya llevaba c(1−t) en el denominador y se conservó; el numerador c(1−t) solo aplicaría si la transferencia estuviera gravada, y se aclara; (4) la tesis del grupo se conserva y se agrega una versión ajustada con resultados; (5) V2 se amplió por capítulo y con los cambios de limpieza; (6) se documentó el contraste de Calefacción Sustentable y Planes de Descontaminación con las glosas (PDF p. 1122–1123), que corrigió la clasificación de Calefacción; (7) se agregó la declaración de descarga con estado pendiente hasta que el grupo la confirme; (8) la meta y el deslizador comparten límites 0–100,00%; (9) la prueba en GitHub Pages queda para el grupo. Cada cambio debe ser verificado por el grupo.</li>
+<li><b>Lo que la IA no verificó:</b> no accedió a Presupuesto Abierto (la fecha de descarga y el corte los informa el grupo) y no probó el sitio en GitHub Pages. El grupo debe revisar y contrastar los resultados antes de entregar.</li></ul></details>
+<details><summary>CSV original</summary><pre id="rawPre"></pre></details>
+<details><summary>CSV final depurado</summary><pre id="cleanPre"></pre></details>
+<details><summary>Código de cálculo (extracto)</summary><pre>tasa = pagos_pesos / (ley_miles * 1000)
+particip = pagos_capitulo / sum(pagos_capitulos)
+acum80 = min k tal que suma(top-k)/total >= 0.80
+promedio = sum(sum)/sum(count)   // universo: Institución A
+meta_$ = ley_miles*1000*meta% ; dif = meta_$ - pagos
+dY = k_G*dG + k_I*dI + k_T*dTr ; k_G = k_I = 1/(1-c(1-t)+m) ; k_T = c/(1-c(1-t)+m)
+dG = dif*(21+22)/gastos ; dI = dif*29/gastos ; dTr = dif*(23+24)/gastos</pre></details></section>
+</main>
+<footer>Medio Ambiente 2026 · Josefa Cortes, Isidora Mundaca, Francisca Sáez · datos: Presupuesto Abierto y Ley N° 21.796 · diseñado con apoyo de IA (Claude) · <a href="#iaLog">ver declaración</a></footer>
+<script type="text/plain" id="rawCsv">partida,capitulo,area,nombre_partida,nombre_capitulo,nombre_area,count,sum
+25,01,014,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI XII REGIÓN MAGALLANES,107,76291406
+25,01,004,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI III REGIÓN ATACAMA,211,94475822
+25,01,005,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI IV REGIÓN COQUIMBO,197,126503530
+25,01,007,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI VI REGIÓN LIBERTADOR GENERAL BERNARDO O´HIGGINS,185,416567107
+25,01,016,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,OFICINA CENTRAL,2643,26373543114
+25,01,018,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARIA DEL MEDIO AMBIENTE,SEREMI REGION DE ÑUBLE,157,223876810
+25,01,003,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI II REGIÓN ANTOFAGASTA,183,98643080
+25,01,002,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI I REGIÓN TARAPACÁ,185,110846692
+25,01,006,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI V REGIÓN VALPARAÍSO,300,129313908
+25,01,008,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI VII REGIÓN DEL MAULE,274,293607563
+25,01,010,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI IX REGIÓN DE LA ARAUCANÍA,201,338408400
+25,01,009,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI VIII REGIÓN DEL BÍO BÍO,213,401895289
+25,01,015,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI REGIÓN METROPOLITANA,128,291189781
+25,01,013,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI XI REGIÓN DE AYSÉN DEL GENERAL CARLOS IBAÑEZ,226,252597826
+25,01,001,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI XV REGIÓN ARICA PARINACOTA,119,64899137
+25,01,011,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI X REGIÓN DE LOS LAGOS,266,443572864
+25,01,012,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI XIV REGIÓN DE LOS RIOS,188,272271801
+25,02,013,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,OFICINA CENTRAL,1664,16634337223
+25,02,001,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA I REGION TARAPACÁ,176,44027754
+25,02,002,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA II REGION ANTOFAGASTA,213,128995339
+25,02,003,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA III REGION ATACAMA,291,101400501
+25,02,004,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA IV REGION COQUIMBO,87,27552570
+25,02,014,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA REGION METROPOLITANA,108,148501988
+25,02,006,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA VI REGION LIBERTADOR GENERAL BERNARDO O´HIGGINS,202,70604281
+25,02,005,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA V REGION VALPARAÍSO,237,82495018
+25,02,015,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA XIV REGION DE LOS RIOS,68,35432412
+25,02,016,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA  XV REGION ARICA PARINACOTA,101,36012009
+25,02,017,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACION AMBIENTAL,SEA REGION DE ÑUBLE,129,42528489
+25,02,007,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA VII REGION DEL MAULE,136,34449485
+25,02,008,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA VIII REGION DEL BÍO BÍO,322,106495912
+25,02,009,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA IX REGION DE LA ARAUCANIA,185,83053058
+25,02,010,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA X REGION DE LOS LAGOS,195,77071660
+25,02,012,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA XII REGION MAGALLANES,126,45063504
+25,02,011,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA XI REGION DE AYSÉN DEL GENERAL CARLOS IBAÑEZ DEL CAMPO,93,58306974
+25,03,013,MINISTERIO DEL MEDIO AMBIENTE,SUPERINTENDENCIA DEL MEDIO AMBIENTE,SMA - OFICINA CENTRAL,3459,14341464250
+25,04,017,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE BIODIVERSIDAD Y ÁREAS PROTEGIDAS,NIVEL CENTRAL,2192,10222861040</script>
+<script type="text/plain" id="cleanCsv">partida,capitulo,area,nombre_partida,nombre_capitulo,nombre_area,count,sum
+25,01,001,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI XV REGIÓN ARICA PARINACOTA,119,64899137
+25,01,002,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI I REGIÓN TARAPACÁ,185,110846692
+25,01,003,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI II REGIÓN ANTOFAGASTA,183,98643080
+25,01,004,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI III REGIÓN ATACAMA,211,94475822
+25,01,005,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI IV REGIÓN COQUIMBO,197,126503530
+25,01,006,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI V REGIÓN VALPARAÍSO,300,129313908
+25,01,007,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI VI REGIÓN LIBERTADOR GENERAL BERNARDO O´HIGGINS,185,416567107
+25,01,008,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI VII REGIÓN DEL MAULE,274,293607563
+25,01,009,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI VIII REGIÓN DEL BÍO BÍO,213,401895289
+25,01,010,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI IX REGIÓN DE LA ARAUCANÍA,201,338408400
+25,01,011,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI X REGIÓN DE LOS LAGOS,266,443572864
+25,01,012,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI XIV REGIÓN DE LOS RIOS,188,272271801
+25,01,013,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI XI REGIÓN DE AYSÉN DEL GENERAL CARLOS IBAÑEZ,226,252597826
+25,01,014,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI XII REGIÓN MAGALLANES,107,76291406
+25,01,015,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI REGIÓN METROPOLITANA,128,291189781
+25,01,016,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,OFICINA CENTRAL,2643,26373543114
+25,01,018,MINISTERIO DEL MEDIO AMBIENTE,SUBSECRETARÍA DEL MEDIO AMBIENTE,SEREMI REGION DE ÑUBLE,157,223876810
+25,02,001,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA I REGION TARAPACÁ,176,44027754
+25,02,002,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA II REGION ANTOFAGASTA,213,128995339
+25,02,003,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA III REGION ATACAMA,291,101400501
+25,02,004,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA IV REGION COQUIMBO,87,27552570
+25,02,005,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA V REGION VALPARAÍSO,237,82495018
+25,02,006,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA VI REGION LIBERTADOR GENERAL BERNARDO O´HIGGINS,202,70604281
+25,02,007,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA VII REGION DEL MAULE,136,34449485
+25,02,008,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA VIII REGION DEL BÍO BÍO,322,106495912
+25,02,009,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA IX REGION DE LA ARAUCANIA,185,83053058
+25,02,010,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA X REGION DE LOS LAGOS,195,77071660
+25,02,011,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA XI REGION DE AYSÉN DEL GENERAL CARLOS IBAÑEZ DEL CAMPO,93,58306974
+25,02,012,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA XII REGION MAGALLANES,126,45063504
+25,02,013,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,OFICINA CENTRAL,1664,16634337223
+25,02,014,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA REGION METROPOLITANA,108,148501988
+25,02,015,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA XIV REGION DE LOS RIOS,68,35432412
+25,02,016,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA  XV REGION ARICA PARINACOTA,101,36012009
+25,02,017,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE EVALUACIÓN AMBIENTAL,SEA REGION DE ÑUBLE,129,42528489
+25,03,013,MINISTERIO DEL MEDIO AMBIENTE,SUPERINTENDENCIA DEL MEDIO AMBIENTE,SMA - OFICINA CENTRAL,3459,14341464250
+25,04,017,MINISTERIO DEL MEDIO AMBIENTE,SERVICIO DE BIODIVERSIDAD Y ÁREAS PROTEGIDAS,NIVEL CENTRAL,2192,10222861040</script>
+<script>
+const $=s=>document.querySelector(s),nf=new Intl.NumberFormat('es-CL'),n=x=>nf.format(Math.round(x));
+const p2=x=>x.toLocaleString('es-CL',{minimumFractionDigits:2,maximumFractionDigits:2})+'%';
+const pp=x=>(x>=0?'+':'−')+Math.abs(x).toLocaleString('es-CL',{minimumFractionDigits:2,maximumFractionDigits:2})+' p.p.';
+const mm=x=>'$'+n(x/1e6)+' MM';
+const parse=t=>{const L=t.trim().split(/\r?\n/);const h=L[0].split(',');return L.slice(1).map(l=>{const c=l.split(',');const o={};h.forEach((k,i)=>o[k]=c[i]);o.count=+o.count;o.sum=+o.sum;return o})};
+// El grupo debe poner true SOLO si descargó el CSV desde el botón oficial de Presupuesto Abierto (no API):
+const DESCARGA_OFICIAL_CONFIRMADA=false;
+const rawT=$('#rawCsv').textContent.trim(),cleanT=$('#cleanCsv').textContent.trim();
+const raw=parse(rawT),D=parse(cleanT);
+// Ley (miles $) · PDF p.1112 partida, p.1115 resumen por capítulo
+const LEY={'01':{g:40983747,pg:'1115 (resumen); 1116, 1120, 1122 (programas)',ing:[1820998,375144,38787545,30,30],gas:[24838045,5063552,20,10672023,60,410017,30]},
+'02':{g:21316181,pg:'1115 (resumen); 1124',ing:[10,12429,21303722,10,10],gas:[17047062,2333210,10,1618424,20,317445,10]},
+'03':{g:16891213,pg:'1115 (resumen); 1126',ing:[10,5978,16885205,10,10],gas:[13129797,2164848,10,1407339,20,189189,10]},
+'04':{g:17392988,pg:'1115 (resumen); 1128',ing:[10,20,17392938,10,10],gas:[10561754,6240132,10,10,20,591052,10]}};
+const PART={ing:[1821028,393571,94369410,60,60],gas:[65576658,15801742,50,13697796,120,1507703,60],tot:96584129};
+const ING=['05 Transferencias corrientes','08 Otros ingresos corrientes','09 Aporte fiscal','12 Recuperación de préstamos','15 Saldo inicial de caja'];
+const GAS=['21 Personal','22 Bienes y servicios','23 Prest. seg. social','24 Transferencias corrientes','25 Íntegros al fisco','29 Activos no financieros','34 Servicio de la deuda'];
+const CAP={};D.forEach(r=>{(CAP[r.capitulo]??={cod:r.capitulo,nom:r.nombre_capitulo,pagos:0,tx:0,areas:[]});const c=CAP[r.capitulo];c.pagos+=r.sum;c.tx+=r.count;c.areas.push(r)});
+const caps=Object.values(CAP),TOT=caps.reduce((a,c)=>a+c.pagos,0),TX=caps.reduce((a,c)=>a+c.tx,0);
+caps.forEach(c=>{c.sh=c.pagos/TOT*100;c.rate=LEY[c.cod]?c.pagos/(LEY[c.cod].g*1000)*100:null});
+const cand=caps.filter(c=>c.areas.length>=5).sort((a,b)=>b.pagos-a.pagos),A=cand[0],tie=cand.length>1&&cand[0].pagos===cand[1].pagos;
+A.areas.forEach(r=>r.sh=r.sum/A.pagos*100);
+const S={s1:null,s2:null,q1:'',q2:'',o1:['pagos',-1],o2:['sum',-1],lc:A.cod,pct:75,cmp:''};
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const tn=(c)=>c.nom.replace('SUBSECRETARÍA DEL MEDIO AMBIENTE','Subsecretaría del MA').replace(/(^|\s)(\S)(\S*)/g,(m,a,b,c2)=>m);
+const short=s=>s.length>34?s.slice(0,32)+'…':s;
+function bars(el,items,sel,fn,max){el.innerHTML='';el.classList.toggle('dim',!!sel);items.forEach((i,k)=>{const b=document.createElement('button');b.className='bar';b.type='button';b.setAttribute('aria-pressed',i.id===sel);b.dataset.tip=i.tip||i.label;
+b.innerHTML=`<span>${i.ic||""} ${short(i.label)}</span><span class="t"><span class="f ${i.cls||""}" style="--w:${Math.max(1,i.val/max*100)}%;--dl:${k*70}ms"></span><span class="v">${i.txt}</span></span>`;b.onclick=()=>fn(i.id===sel?null:i.id);el.appendChild(b)});if(!el.classList.contains('in'))reveal(el)}
+function sortBy(arr,[k,d]){return [...arr].sort((a,b)=>typeof a[k]==='string'?d*-a[k].localeCompare(b[k]):d*-(a[k]-b[k])*-1*-1)}
+function th(id,cols,key,st){return '<thead><tr>'+cols.map(([k,l,left])=>`<th class="${left?'l':''}" scope="col" aria-sort="${st[0]===k?(st[1]>0?'ascending':'descending'):'none'}"><button type="button" data-k="${k}" data-t="${key}">${l}${st[0]===k?(st[1]>0?' ▲':' ▼'):''}</button></th>`).join('')+'</tr></thead>'}
+function cmpSort(arr,[k,d]){return [...arr].sort((a,b)=>typeof a[k]==='string'?d*a[k].localeCompare(b[k]):d*(a[k]-b[k]))}
+document.addEventListener('click',e=>{const b=e.target.closest('th button');if(!b)return;const key=b.dataset.t,k=b.dataset.k,st=S[key];S[key]=[k,st[0]===k?-st[1]:(typeof (key==='o1'?caps[0][k]:A.areas[0][k])==='string'?1:-1)];if(key==='o1'||key==='o2')render()});
+function render(){
+ $('#tot1').textContent=n(TOT)+' $';
+ const filt1=caps.filter(c=>!S.q1||norm(c.cod+' '+c.nom).includes(norm(S.q1)));
+ const L1=cmpSort(filt1,S.o1);
+ $('#e1').innerHTML=filt1.length?'':'<div class="empty" role="status">Ningún capítulo coincide con «'+S.q1+'». Universo: 4 capítulos.</div>';
+ $('#t1').innerHTML=th(1,[['cod','Cód.',1],['nom','Capítulo',1],['pagos','Pagos ($)'],['tx','Transacciones'],['sh','Particip. ministerio']],'o1',S.o1)+'<tbody>'+L1.map(c=>`<tr data-c="${c.cod}" tabindex="0" class="${S.s1===c.cod?'sel':''}${c===A?' dom':''}"><td>${c.cod}</td><td class="l">${c.nom}</td><td>${n(c.pagos)}</td><td>${n(c.tx)}</td><td>${p2(c.sh)}</td></tr>`).join('')+`</tbody><tfoot><tr><td></td><td class="l"><b>Total ministerio (${caps.length} capítulos, ${caps.reduce((a,c)=>a+c.areas.length,0)} áreas)</b></td><td><b>${n(TOT)}</b></td><td><b>${n(TX)}</b></td><td><b>100,00%</b></td></tr></tfoot>`;
+ bars($('#bars1'),cmpSort(caps,['pagos',-1]).map(c=>({cls:'c'+(+c.cod),ic:CHI[c.cod],id:c.cod,label:c.cod+' '+c.nom,val:c.pagos,txt:mm(c.pagos),tip:`<b>${c.nom}</b><br>Pagos: $${n(c.pagos)}<br>Transacciones: ${n(c.tx)}<br>Participación: ${p2(c.sh)}`})),S.s1,v=>{S.s1=v;render()},Math.max(...caps.map(c=>c.pagos)));
+ const cols=['#34502A','#5A7549','#7A9668','#F4B8B8'];let off=0;const R=70,C=2*Math.PI*R;
+ $('#donut').innerHTML='<circle class="ringo" r="94" cx="100" cy="100" fill="none" stroke="#E4707A" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round"/><circle r="52" cx="100" cy="100" fill="#F9DBD6" opacity=".35"/>'+cmpSort(caps,['pagos',-1]).map((c,i)=>{const len=c.sh/100*C,s=`<circle class="arc" tabindex="0" role="button" aria-label="${c.nom}: ${p2(c.sh)}" data-arc="${c.cod}" data-tip="<b>${c.nom}</b><br>${mm(c.pagos)} · ${p2(c.sh)}" r="${R}" cx="100" cy="100" fill="none" stroke="url(#pat${+c.cod})" stroke-width="${S.s1===c.cod?34:24}" style="--l:${len};--c:${C};--dl:${i*180}ms" transform="rotate(-90 100 100)" opacity="${S.s1&&S.s1!==c.cod?.35:1}" stroke-dashoffset="${-off}"/>`;off+=len;return s}).join('')+`<text x="100" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">${mm(TOT)}</text><text x="100" y="114" text-anchor="middle" font-size="9" fill="currentColor">pagos totales</text>`;if(!$('#donut').classList.contains('in'))reveal($('#donut'));
+ $('#leg').innerHTML=cmpSort(caps,['pagos',-1]).map((c,i)=>`<li><span class="sw c${+c.cod}"></span> ${c.cod} ${c.nom}: <b>${p2(c.sh)}</b></li>`).join('');
+ let ac=0,k80=0;const rk=cmpSort(caps,['pagos',-1]);const rows=rk.map((c,i)=>{ac+=c.sh;if(!k80&&ac>=80)k80=i+1;return `<tr><td>${i+1}</td><td class="l">${c.nom}</td><td>${p2(c.sh)}</td><td>${p2(ac)}</td></tr>`}).join('');
+ $('#pareto').innerHTML=`<h3>Ranking y concentración (80,00 %)</h3><p>Como el ministerio tiene solo ${caps.length} capítulos, se muestran todos (no hay cinco). <b>Bastan ${k80} capítulos</b> para superar el 80,00 % de los pagos. Concentración no es desempeño: solo describe dónde se pagó más.</p>${parChart(rk)}<div class="tw"><table><thead><tr><th>#</th><th class="l">Capítulo</th><th>Particip.</th><th>Acumulado</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+ window.K80=k80;if(!$('#pareto').classList.contains('in'))reveal($('#pareto'));
+ // Level 2
+ $('#aRule').innerHTML=`Institución A = capítulo con mayores pagos entre los que tienen ≥5 áreas: <b>${A.cod} ${A.nom}</b> (${A.areas.length} áreas; ${cand.length} capítulos cumplen la regla; ${tie?'⚠ hay empate, informar al docente':'sin empate'}). Denominador: pagos de A = <b>${n(A.pagos)}</b> $.`;
+ const f2=A.areas.filter(r=>!S.q2||norm(r.area+' '+r.nombre_area).includes(norm(S.q2)));
+ $('#e2').innerHTML=f2.length?'':'<div class="empty" role="status">Ninguna área coincide con «'+S.q2+'». Universo: '+A.areas.length+' áreas de A.</div>';
+ bars($('#bars2'),cmpSort(f2,['sum',-1]).map(r=>({cls:r===dom?'c1':'c3',id:r.area,label:r.area+' '+r.nombre_area,val:r.sum,txt:p2(r.sh),tip:`<b>${r.nombre_area}</b><br>Pagos: $${n(r.sum)}<br>Transacciones: ${n(r.count)}<br>Participación en A: ${p2(r.sh)}<br>Promedio: $${n(r.sum/r.count)}`})),S.s2,v=>{S.s2=v;render()},A.areas[0]&&Math.max(...A.areas.map(r=>r.sum)));
+ bubbles(f2);
+ $('#t2').innerHTML=th(2,[['area','Área',1],['nombre_area','Nombre',1],['sum','Pagos ($)'],['count','Transacciones'],['sh','Particip. en A']],'o2',S.o2)+'<tbody>'+cmpSort(f2,S.o2).map(r=>`<tr data-a="${r.area}" tabindex="0" class="${S.s2===r.area?'sel':''}${r===dom?' dom':''}"><td>${r.area}</td><td class="l">${r.nombre_area}</td><td>${n(r.sum)}</td><td>${n(r.count)}</td><td>${p2(r.sh)}</td></tr>`).join('')+`</tbody><tfoot><tr><td></td><td class="l"><b>Total A</b></td><td><b>${n(A.pagos)}</b></td><td><b>${n(A.tx)}</b></td><td><b>100,00%</b></td></tr></tfoot>`;
+ const cr=S.cmp&&A.areas.find(r=>r.area===S.cmp)||A.areas.slice().sort((a,b)=>b.sum-a.sum)[1],sa=S.s2&&A.areas.find(r=>r.area===S.s2)||dom;
+ $('#cmpOut').innerHTML=`<p><b>${sa.nombre_area}</b> (${S.s2?'seleccionada':'dominante'}) vs <b>${cr.nombre_area}</b>:</p><ul><li>${p2(sa.sh)} vs ${p2(cr.sh)} de los pagos de A → diferencia ${pp(sa.sh-cr.sh)}</li><li>Pagos: ${n(sa.sum)} vs ${n(cr.sum)} $ (razón ${(sa.sum/cr.sum).toLocaleString('es-CL',{maximumFractionDigits:1})}×)</li><li>Prom. por transacción: ${n(sa.sum/sa.count)} vs ${n(cr.sum/cr.count)} $</li></ul><p class="note">${dom.nombre_area} concentra ${p2(dom.sh)} de A: es un área administrativa, no necesariamente el destino final del gasto en regiones.</p>`;
+ $('#avg').innerHTML=`<h3>Pago promedio por transacción</h3><p>Universo: todas las áreas de A (${A.areas.length}). Promedio = ${n(A.pagos)} / ${n(A.tx)} = <b>$${n(A.pagos/A.tx)}</b> por transacción. Excluyendo la Oficina Central: <b>$${n((A.pagos-dom.sum)/(A.tx-dom.count))}</b>; en la Oficina Central: <b>$${n(dom.sum/dom.count)}</b>.</p><p class="note">Es un promedio de montos pagados por registro de pago, no el monto por beneficiario: mezcla remuneraciones, proveedores y transferencias, y una transacción puede agrupar a muchas personas.</p>`;
+ // Law
+ const L3=cmpSort(caps.filter(c=>LEY[c.cod]).map(c=>({...c,ley:LEY[c.cod].g*1000,dif:c.rate-75,difm:c.pagos-LEY[c.cod].g*1000*.75})),['cod',1]);
+ $('#t3').innerHTML='<thead><tr><th class="l">Capítulo</th><th>Pagos ($)</th><th>Ley (miles $)</th><th>Ley (pesos)</th><th>Tasa</th><th>vs 75%</th><th>Pagos − 75%·ley ($)</th><th class="l">Págs. PDF</th></tr></thead><tbody>'+L3.map(c=>`<tr><td class="l">${c.cod} ${c.nom}</td><td>${n(c.pagos)}</td><td>${n(LEY[c.cod].g)}</td><td>${n(c.ley)}</td><td>${p2(c.rate)}</td><td>${pp(c.dif)}</td><td>${(c.difm<0?'−':'+')+n(Math.abs(c.difm))}</td><td class="l">${LEY[c.cod].pg}</td></tr>`).join('')+'</tbody>';
+ $('#hLey').textContent=n(PART.tot);
+ meta();
+}
+const dom=A.areas.slice().sort((a,b)=>b.sum-a.sum)[0];
+function meta(){
+ const c=CAP[S.lc],ley=LEY[S.lc].g*1000,tg=ley*S.pct/100,df=tg-c.pagos,rate=c.rate;
+ $('#meta').innerHTML=`<div class="meter" role="img" aria-label="Tasa de pagos ${p2(rate)}; meta ${p2(S.pct)}"><i style="width:${Math.min(100,rate)}%"></i><u style="left:${Math.min(100,S.pct)}%" title="meta"></u><em>Tasa actual ${p2(rate)}</em></div>
+ <p>Ley ${c.nom}: <b>${n(LEY[S.lc].g)}</b> miles $ = ${n(ley)} $ (PDF p. ${LEY[S.lc].pg.split(' ')[0]}). Meta ${p2(S.pct)} → monto objetivo <b>$${n(tg)}</b>. Pagos actuales $${n(c.pagos)}.<br>Diferencia: <b>${df>=0?'faltan ':'sobran '}$${n(Math.abs(df))}</b> (${pp(S.pct-rate)}).</p>`;
+ escen(df,c);updRate();updEsc(df,c)}
+function escen(df,c){
+ const g=LEY[S.lc].gas,T=g.reduce((a,b)=>a+b,0),comp=(g[0]+g[1])/T,tr=(g[2]+g[3])/T,inv=g[5]/T,fin=(g[4]+g[6])/T;
+ $('#esc').innerHTML=`<p>Meta ${p2(S.pct)} sobre ${c.nom}: Δ pagos = <b>${df>=0?'+':'−'}$${n(Math.abs(df))}</b> (${mm(Math.abs(df))}).</p>
+ <p class="note">Supuesto explícito: la variación se reparte como la composición legal del capítulo (PDF p. 1115): compras públicas G (personal y bienes y servicios, subt. 21–22) ${p2(comp*100)}; transferencias Tr (subt. 23 prestaciones de seguridad social y 24) ${p2(tr*100)}; inversión pública I (subt. 29, formación de capital) ${p2(inv*100)}; operaciones financieras o de otro tipo (25, 34), sin efecto directo sobre la demanda, ${p2(fin*100)}. Es un supuesto, no un dato.</p>`;
+ const cp=+$('#pc').value,t=+$('#pt').value,m=+$('#pm').value,have=$('#pc').value!==''&&$('#pt').value!==''&&$('#pm').value!=='';
+ let h=`<p><b>Mecanismo (impuesto proporcional t e importaciones m):</b> Y = c(Y − tY + TR) + I + G + X − mY ⇒ Y·[1 − c(1−t) + m] = I + G + c·TR + X. Por eso k<sub>G</sub> = k<sub>I</sub> = 1/[1 − c(1−t) + m] (compra pública G e inversión pública I son gasto autónomo) y k<sub>T</sub> = c/[1 − c(1−t) + m] = c·k<sub>G</sub>: una transferencia solo mueve la demanda por la fracción c que se consume, y c(1−t) queda en el denominador. Se supone que la transferencia no está gravada; si lo estuviera, el numerador sería c(1−t). ΔY = k<sub>G</sub>·ΔG + k<sub>I</sub>·ΔI + k<sub>T</sub>·ΔTr. La inversión pública se separa de G porque en cuentas nacionales es formación bruta de capital (I) y además aumenta el stock de capital; en el modelo simple del curso suele sumarse a G. Solo la parte que se ejecute como G, I o Tr cuenta; una diferencia de pagos no equivale automáticamente a ΔG, ΔI ni a ΔPIB.</p>`;
+ if(have){const den=1-cp*(1-t)+m,kG=1/den,kI=kG,kT=cp/den,dG=df*comp,dI=df*inv,dT=df*tr,dY=kG*dG+kI*dI+kT*dT;h+=`<p>Con tus supuestos: k<sub>G</sub>=k<sub>I</sub>=${kG.toFixed(3)}; k<sub>T</sub>=${kT.toFixed(3)} (denominador 1 − c(1−t) + m = ${den.toFixed(3)}). ΔG≈${mm(dG)}; ΔI≈${mm(dI)}; ΔTr≈${mm(dT)} → <b>ΔY ≈ ${dY<0?'−':''}${mm(Math.abs(dY))}</b> (ilustrativo; supone capacidad ociosa, precios rígidos y que todo se ejecuta como gasto en producción nacional).</p>`}else h+=`<p>Resultado simbólico: ΔY = k<sub>G</sub>·(${p2(comp*100)}·Δpagos) + k<sub>I</sub>·(${p2(inv*100)}·Δpagos) + k<sub>T</sub>·(${p2(tr*100)}·Δpagos), con Δpagos = ${df>=0?'+':'−'}$${n(Math.abs(df))}. Ingresa c, t y m para obtener un número ilustrativo.</p>`;
+ $('#mult').innerHTML=h}
+function macro(){
+ const ia=PART.ing,s=ia.reduce((a,b)=>a+b,0);
+ $('#macroTxt').innerHTML=`<article class="card"><h3>1 · Demanda agregada</h3><p>Y = C + I + G + X − M. Clasificación usada: personal y bienes y servicios (subt. 21–22) = compras públicas (G); prestaciones de seguridad social y transferencias (subt. 23–24) = transferencias (no son G); activos no financieros (subt. 29) = inversión pública (I). En la ley (PDF p. 1122–1123) <b>Planes de Descontaminación</b> ($3.161.374 miles; glosa 04, p. 1123, todo en bienes y servicios) son compras que entran a G. <b>Calefacción Sustentable</b> ($2.887.828 miles; glosa 03, p. 1122–1123) incluye $1.090.814 miles explícitos en bienes y servicios y la adquisición e instalación de calefactores; el grupo la trata como compra pública, pero solo parte del monto está detallada en la glosa. El <b>Fondo de Protección Ambiental</b> ($866.040 miles, p. 1116) es transferencia al sector privado: no es G; llega a la demanda vía consumo o inversión de quienes la reciben, según su propensión a gastar. La <b>adquisición de activos no financieros</b> (subt. 29: $${n(PART.gas[5])} miles, p. 1112; p. ej. cap. 04, p. 1128) es inversión pública (I), distinta de las compras corrientes (G). Las prestaciones de seguridad social (subt. 23: $${n(PART.gas[2])} miles) son transferencias, no compras. Las operaciones financieras (subt. 25 y 34: $${n(PART.gas[4]+PART.gas[6])} miles, p. 1112) son marginales. Límite: pagos ≠ devengo; autorización ≠ ejecución.</p></article>
+ <article class="card"><h3>2 · Multiplicador</h3><p>Una mayor compra pública eleva el ingreso, el consumo y de nuevo el ingreso, amortiguado por impuestos (t) e importaciones (m). Condiciones: capacidad ociosa, precios y tasa rígidos, sin desplazamiento (crowding out). Supuestos explícitos arriba; no hay parámetros en las fuentes, por eso es simbólico salvo que los ingreses tú.</p></article>
+ <article class="card"><h3>3 · Financiamiento</h3><p>Ingresos de la partida (p. 1112): ${ING.map((l,i)=>`${l}: ${n(ia[i])} (${p2(ia[i]/PART.tot*100)})`).join('; ')}. El <b>aporte fiscal</b> financia ${p2(ia[2]/PART.tot*100)}: depende de impuestos, deuda o recortes en otro lado. Un aumento de pagos hacia la meta se financiaría con más aporte fiscal: si es con deuda, puede haber efecto de tasas o equivalencia ricardiana; si es con impuestos, se reduce el multiplicador (t). Son montos presupuestados, no ingresos percibidos.</p></article>
+ <article class="card"><h3>4 · Tesis</h3><p>Nuestra tesis y su separación entre hechos, hipótesis y límites están en la sección <a href="#hall">Hallazgos</a>.</p></article>`}
+function hall(){
+ const rk=cmpSort(caps,['pagos',-1]),lo=caps.filter(c=>c.rate!=null).sort((a,b)=>a.rate-b.rate)[0],hi=caps.filter(c=>c.rate!=null).sort((a,b)=>b.rate-a.rate)[0];
+ $('#hl').innerHTML=`<article class="card"><h3>Hallazgo 1 · Concentración</h3>${M1()}<p><b>Evidencia:</b> ${rk[0].nom} concentra ${p2(rk[0].sh)} y ${K80} capítulos superan el 80,00 % (tabla Nivel 1).</p><p><b>Interpretación/límite:</b> concentración de pagos, no mejor desempeño; depende del tamaño de cada institución.</p></article>
+ <article class="card"><h3>Hallazgo 2 · Estructura de A</h3>${M2()}<p><b>Evidencia:</b> ${dom.nombre_area} = ${p2(dom.sh)} de los pagos de A y promedio $${n(dom.sum/dom.count)} por transacción (tabla Nivel 2).</p><p><b>Interpretación/límite:</b> es un área administrativa/central; el destino final regional no se observa en el CSV.</p></article>
+ <article class="card"><h3>Hallazgo 3 · Tasas frente a la ley</h3>${M3()}<p><b>Evidencia:</b> la tasa va de ${p2(lo.rate)} (${lo.nom}) a ${p2(hi.rate)} (${hi.nom}) frente al referente 75,00 % (tabla Pagos y ley).</p><p><b>Interpretación/límite:</b> depende del corte de pagos (31-10-2026) y compara pagos con presupuesto inicial; no prueba atraso ni eficiencia.</p></article>`;
+ reveal($('#hl'));
+ $('#tesis').innerHTML=`<h3>Tesis del grupo</h3><blockquote>Consideramos que el presupuesto destinado al Ministerio del Medio Ambiente es importante para el desarrollo de Chile, ya que permite financiar acciones que protegen nuestros recursos naturales y contribuyen al bienestar de la sociedad. Además, creemos que su impacto no solo se refleja en el cuidado ambiental, sino también en la economía, por lo que es fundamental analizar cómo se utilizan estos recursos y qué beneficios generan para el país.</blockquote>
+<p><b>Tesis ajustada a los resultados:</b> el Ministerio es relevante por los bienes públicos ambientales que financia, pero su efecto directo sobre la demanda agregada es acotado, porque su presupuesto es sobre todo gasto de funcionamiento y se financia casi por completo con aporte fiscal.</p>
+<p><b>Hechos (CSV y ley):</b> los pagos suman ${mm(TOT)} en ${TX.toLocaleString('es-CL')} transacciones hasta el 31-10-2026; ${rk[0].nom} concentra ${p2(rk[0].sh)} y ${K80} capítulos superan el 80,00 %; en A, ${dom.nombre_area} reúne ${p2(dom.sh)}. Las tasas frente a la ley van de ${p2(lo.rate)} (${lo.nom}) a ${p2(hi.rate)} (${hi.nom}). La ley presupuesta ${n(PART.tot)} miles de $ (p. 1112): personal ${p2(PART.gas[0]/PART.tot*100)} y bienes y servicios ${p2(PART.gas[1]/PART.tot*100)} (G, suman ${p2((PART.gas[0]+PART.gas[1])/PART.tot*100)}), transferencias (subt. 23–24) ${p2((PART.gas[2]+PART.gas[3])/PART.tot*100)}, inversión pública (subt. 29) ${p2(PART.gas[5]/PART.tot*100)}; el aporte fiscal financia ${p2(PART.ing[2]/PART.tot*100)} de los ingresos. Existen programas ambientales concretos (Planes de Descontaminación, Calefacción Sustentable, Fondo de Protección Ambiental; p. 1116 y 1122–1123).</p>
+<p><b>Hipótesis (teoría de Macroeconomía I):</b> si el gasto del Ministerio mueve la demanda, lo hace sobre todo por consumo público (G) con k<sub>G</sub> = 1/[1 − c(1−t) + m]; la inversión pública (I) y las transferencias (k<sub>T</sub> = c·k<sub>G</sub>) pesan poco en su composición, y como casi todo se financia con aporte fiscal, más gasto exigiría más impuestos (menor multiplicador), deuda o reasignación. Su valor económico principal estaría en externalidades y capital natural, que el PIB no mide. Estas ideas no se demuestran con estos datos.</p>
+<p><b>Límites:</b> los pagos no son gasto devengado; la ley es presupuesto inicial; el CSV no mide resultados ambientales, beneficios ni empleo; una tasa de pagos no prueba eficiencia ni impacto, y no hay parámetros macroeconómicos en las fuentes.</p>`}
+function validar(){
+ const sA=A.areas.reduce((a,r)=>a+r.sum,0),shA=A.areas.reduce((a,r)=>a+r.sh,0),shC=caps.reduce((a,c)=>a+c.sh,0);
+ const sraw=raw.filter(r=>r.partida==='25').reduce((a,r)=>a+r.sum,0),chg=raw.filter((r,i)=>r.nombre_capitulo!==D[i]?.nombre_capitulo||0).length;
+ const keys=new Set(D.map(r=>r.partida+r.capitulo+r.area)),blank=D.filter(r=>Object.values(r).some(v=>v===''||v==null||Number.isNaN(v))).length;
+ const rf=raw.filter(r=>r.partida==='25'),dm={};D.forEach(r=>dm[r.capitulo+'|'+r.area]=r);
+ const chC=new Set(),chA=new Set();let nC=0,nA=0,nV=0;rf.forEach(r=>{const d=dm[r.capitulo+'|'+r.area];if(!d)return;if(r.nombre_capitulo!==d.nombre_capitulo){nC++;chC.add(r.nombre_capitulo+' → '+d.nombre_capitulo)}if(r.nombre_area!==d.nombre_area){nA++;chA.add(r.nombre_area+' → '+d.nombre_area)}if(r.sum!==d.sum||r.count!==d.count)nV++});
+ const V2x=Object.keys(CAP).sort().map(k=>{const o=rf.filter(r=>r.capitulo===k),so=o.reduce((a,r)=>a+r.sum,0),to=o.reduce((a,r)=>a+r.count,0);return['V2·'+k,'Cap. '+k+': original filtrado vs limpio (pagos y transacciones)',n(so)+' vs '+n(CAP[k].pagos)+' $ · '+n(to)+' vs '+n(CAP[k].tx)+' transacciones ('+o.length+' vs '+CAP[k].areas.length+' filas)',so===CAP[k].pagos&&to===CAP[k].tx&&o.length===CAP[k].areas.length]}).concat([['V2·cambios','Cambios por limpieza','Nombres de capítulo normalizados: '+nC+' filas ('+([...chC].join('; ')||'ninguno')+'); nombres de área cambiados: '+nA+' filas'+(nA?' ('+[...chA].join('; ')+')':'')+'; filas con count o sum modificados: '+nV+'; filas eliminadas: '+(rf.length-D.length)+'. Los montos no se alteran: solo se unifica el nombre por código.',nV===0&&rf.length===D.length]]);
+ const rows=[['V1','Suma de áreas de A vs total de A',n(sA)+' vs '+n(A.pagos),sA===A.pagos],['V2','Capítulos vs original filtrado (partida 25)',n(TOT)+' vs '+n(sraw)+' ('+raw.length+' filas originales, '+D.length+' limpias; '+chg+' nombres normalizados)',TOT===sraw],...V2x,['V3','Duplicados y vacíos',(D.length-keys.size)+' duplicados; '+blank+' vacíos',keys.size===D.length&&!blank],['V4','Unidades: ley miles×1.000',n(LEY['01'].g)+' miles × 1.000 = '+n(LEY['01'].g*1000)+' $; pagos en pesos',true],['V5','Participaciones suman 100,00 %','Capítulos '+p2(shC)+'; A '+p2(shA)+' (redondeo a 2 decimales)',Math.abs(shC-100)<1e-6&&Math.abs(shA-100)<1e-6]];
+ $('#val').innerHTML='<thead><tr><th class="l">Cód.</th><th class="l">Control</th><th class="l">Resultado</th><th>Estado</th></tr></thead><tbody>'+rows.map(r=>`<tr><td class="l">${r[0]}</td><td class="l">${r[1]}</td><td class="l">${r[2]}</td><td class="${r[3]?'ok':''}">${r[3]?'✔ OK':'✖ Revisar'}</td></tr>`).join('')+'</tbody>';
+ const c1=CAP['01'];
+ $('#chk').innerHTML='<thead><tr><th class="l">Comprobación</th><th class="l">Fuente</th><th class="l">Operación</th><th class="l">Resultado</th><th class="l">Contraste</th></tr></thead><tbody>'+
+ `<tr><td class="l">Suma</td><td class="l">CSV, cap. 01 (17 filas)</td><td class="l">Σ sum</td><td class="l">${n(c1.pagos)}</td><td class="l">Recalculado con Python: 30.008.504.130 ✔</td></tr>
+ <tr><td class="l">Conversión de ley</td><td class="l">PDF p. 1115, GASTOS cap. 01</td><td class="l">40.983.747 × 1.000</td><td class="l">${n(40983747000)} $</td><td class="l">Suma de programas p. 1116+1120+1122 = 31.160.182+1.714.177+8.109.388 = 40.983.747 ✔</td></tr>
+ <tr><td class="l">Tasa</td><td class="l">CSV y ley cap. 01</td><td class="l">pagos / ley en pesos</td><td class="l">${p2(c1.rate)}</td><td class="l">Python con fracciones exactas: 73.2205% ✔</td></tr>
+ <tr><td class="l">Interpretación (contraste con la ley)</td><td class="l">Ley PDF p. 1122–1123, glosas 03 y 04 (cap. 01, prog. 03)</td><td class="l">Interpretación: «Calefacción Sustentable y Planes de Descontaminación son compra pública (G)». Se compara cada monto con lo que detalla su glosa.</td><td class="l">Planes (3.161.374 miles): la glosa 04 lo asigna 100,00% a bienes y servicios de consumo. Calefacción (2.887.828 miles): la glosa 03 detalla solo 1.090.814 en bienes y servicios + 16.590 en convenios con personas naturales = 1.107.404 (38,35%); quedan 1.780.424 miles (61,65%) sin detalle.</td><td class="l">Se conserva Planes como G. Calefacción se corrige: solo la parte detallada se trata como compra; el resto no se clasifica (la entrega de calefactores a hogares podría ser transferencia en especie o inversión). Es una hipótesis acotada por la glosa.</td></tr></tbody>`}
+async function csvDl(t,name){const d=window.claude?await window.claude.use('downloads'):null;if(d){try{await d.save({filename:name,data:'\ufeff'+t})}catch(e){}return}const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+t],{type:'text/csv;charset=utf-8'}));a.download=name;a.click()}
+function kp(){const items=[[TOT,'pagos acumulados ($)',v=>n(v)],[TX,'transacciones',n],[caps.length,'capítulos',n],[D.length,'áreas (filas)',n]];
+ $('#kpis').innerHTML=items.map(i=>`<div class="kpi"><b data-v="${i[0]}">${i[2](i[0])}</b><span>${i[1]}</span></div>`).join('');
+ if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.querySelectorAll('.kpi b').forEach((b,j)=>{const v=items[j][0],f=items[j][2];let t0;const st=ts=>{t0??=ts;const p=Math.min(1,(ts-t0)/1100);b.textContent=f(v*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(st);else b.textContent=f(v)};requestAnimationFrame(st)})}
+function init(){
+ $('#rawPre').textContent=rawT;$('#cleanPre').textContent=cleanT;
+ $('#lc').innerHTML=Object.keys(LEY).map(k=>`<option value="${k}">${k} ${CAP[k].nom}</option>`).join('');
+ $('#cmp').innerHTML='<option value="">(segunda área mayor)</option>'+A.areas.map(r=>`<option value="${r.area}">${r.area} ${r.nombre_area}</option>`).join('');
+ {const ok=raw.length&&Object.keys(raw[0]).join()==='partida,capitulo,area,nombre_partida,nombre_capitulo,nombre_area,count,sum';$('#dlDecl').innerHTML='<b>Declaración de descarga:</b> ruta Presupuesto Abierto → Instituciones → Ministerio del Medio Ambiente → botón CSV bajo el gráfico de bloques (sin API). Estructura del archivo: '+(ok?'8 columnas esperadas ✔ (indicio, no prueba del origen)':'⚠ el encabezado no coincide con las 8 columnas')+'. Estado: '+(DESCARGA_OFICIAL_CONFIRMADA?'<b class="ok">✔ confirmado por el grupo: descargado desde el botón oficial, no desde la API.</b>':'<b>⚠ pendiente de confirmación del grupo</b> (cambiar DESCARGA_OFICIAL_CONFIRMADA a true en el código solo si es efectivamente así).')}
+ rateInit();render();
+ $('#concl').innerHTML=`<b>Conclusión principal:</b> ${caps.length} capítulos, ${D.length} áreas y ${n(TX)} transacciones suman ${mm(TOT)}; ${K80} capítulos concentran más del 80,00 % y la Subsecretaría (${p2(CAP['01'].sh)}) lidera. Frente a la ley, las tasas oscilan entre ${p2(Math.min(...caps.map(c=>c.rate)))} y ${p2(Math.max(...caps.map(c=>c.rate)))}.`;
+ kp();macro();hall();validar();
+ const bind=(id,fn)=>$(id).addEventListener('input',e=>{fn(e.target.value);render()});
+ bind('#q1',v=>S.q1=v);bind('#q2',v=>S.q2=v);$('#cmp').onchange=e=>{S.cmp=e.target.value;render()};
+ $('#lc').onchange=e=>{S.lc=e.target.value;meta()};
+ const setP=v=>{S.pct=Math.max(0,Math.min(100,+v||0));$('#lp').value=S.pct;$('#lpn').value=S.pct;meta()};$('#lp').oninput=e=>setP(e.target.value);$('#lpn').oninput=e=>setP(e.target.value);
+ ['#pc','#pt','#pm'].forEach(i=>$(i).oninput=meta);
+ $('#clr1').onclick=()=>{S.s1=null;render()};$('#clr2').onclick=()=>{S.s2=null;render()};
+ const rowKey=e=>{const r=e.target.closest('tr[data-c],tr[data-a]');if(!r||(e.type==='keydown'&&e.key!=='Enter'&&e.key!==' '))return;e.preventDefault();if(r.dataset.c)S.s1=S.s1===r.dataset.c?null:r.dataset.c;else S.s2=S.s2===r.dataset.a?null:r.dataset.a;render()};
+ document.addEventListener('click',rowKey);document.addEventListener('keydown',rowKey);
+ $('#reset').onclick=()=>{Object.assign(S,{s1:null,s2:null,q1:'',q2:'',o1:['pagos',-1],o2:['sum',-1],lc:A.cod,pct:75,cmp:''});['#q1','#q2','#pc','#pt','#pm'].forEach(i=>$(i).value='');$('#cmp').value='';$('#lc').value=A.cod;$('#lp').value=75;$('#lpn').value=75;render()};
+ $('#dl').onclick=()=>csvDl(cleanT,'medio_ambiente_2026_pagos_final.csv');$('#dlo').onclick=()=>csvDl(rawT,'pagos_original.csv');
+ render()}
+const RN=s=>()=>(s=(s*16807)%2147483647)/2147483647,f1=x=>x.toFixed(1);
+const grass=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})" stroke="${c}" stroke-width="3" stroke-linecap="round" fill="none"><path d="M0 0Q-4-18-14-26M0 0Q0-22 2-32M0 0Q5-18 15-24"/></g>`;
+const flower=(x,y,s,pc,sc)=>`<g class="sway"><g transform="translate(${x} ${y}) scale(${s})"><path d="M0 0V-30" stroke="${sc}" stroke-width="3"/><g fill="${pc}" stroke="#0004" stroke-width=".7">${[0,72,144,216,288].map(a=>`<circle cx="${f1(Math.cos(a*Math.PI/180)*6)}" cy="${f1(-34+Math.sin(a*Math.PI/180)*6)}" r="5"/>`).join('')}</g><circle cx="0" cy="-34" r="4" fill="#F9DBD6" stroke="#0004" stroke-width=".7"/></g></g>`;
+const fern=(x,y,s,c)=>{let l='';for(let i=1;i<=7;i++){const yy=-i*9,w=24-i*2.8;l+=`M0 ${yy}Q${-w/2} ${yy-8} ${-w} ${yy-3}M0 ${yy}Q${w/2} ${yy-8} ${w} ${yy-3}`}return `<g class="sway"><g transform="translate(${x} ${y}) scale(${s})" stroke="${c}" stroke-width="3" stroke-linecap="round" fill="none"><path d="M0 0V-68${l}"/></g></g>`};
+const bush=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})" fill="${c}"><circle cx="-14" cy="-8" r="14"/><circle cx="4" cy="-15" r="18"/><circle cx="22" cy="-7" r="13"/></g>`;
+const tree=(x,y,s,c,t)=>`<g transform="translate(${x} ${y}) scale(${s})"><rect x="-4" y="-40" width="8" height="40" fill="${t}"/><circle cx="0" cy="-58" r="26" fill="${c}"/><circle cx="-18" cy="-44" r="17" fill="${c}"/><circle cx="18" cy="-44" r="17" fill="${c}"/></g>`;
+const pn=(x,y,s,c)=>`<path transform="translate(${x} ${y}) scale(${s})" d="M0 0L14 34H-14ZM0 16L18 54H-18ZM0 32L22 76H-22Z" fill="${c}"/>`;
+const cbird=(x,y,s,c,f,b)=>`<g transform="translate(${x} ${y}) scale(${f*s} ${s})"><path d="M-9-2L-24 5L-8 5Z" fill="${c}"/><ellipse rx="12" ry="8.5" fill="${c}"/><ellipse cx="-1" cy="2" rx="7" ry="4" fill="${b}"/><circle cx="9" cy="-7" r="6.5" fill="${c}"/><path d="M14-8L22-5L14-3Z" fill="#E4707A"/><circle cx="10.5" cy="-8" r="1.5" fill="#fff"/><path d="M-2 8V14M3 8V14" stroke="#5a3a3a" stroke-width="1.6"/></g>`;
+const vb=(x,y,s,c)=>`<path transform="translate(${x} ${y}) scale(${s})" d="M0 0Q6-9 12 0Q18-9 24 0" stroke="${c}" stroke-width="2.4" fill="none" stroke-linecap="round"/>`;
+const flock=(c,d,y0,n=6)=>{const r=RN(7+d|0);let g='';for(let i=0;i<n;i++)g+=vb(i*34+r()*14,y0+(i%3)*14+r()*8,.9+r()*.7,c);return `<g class="drift" style="--d:${d}s">${g}</g>`};
+const butter=(x,y,c)=>`<g class="sway"><g transform="translate(${x} ${y})"><ellipse cx="-6" cy="-3" rx="7" ry="5" fill="${c}"/><ellipse cx="6" cy="-3" rx="7" ry="5" fill="${c}"/><path d="M0-8V6" stroke="#22331c" stroke-width="2"/></g></g>`;
+function scene(p,seed){const r=RN(seed);let s=(p.back||'')+`<path d="M0 150Q200 90 420 140T800 120T1200 140V220H0Z" fill="${p.h[0]}"/><path d="M0 175Q260 120 560 170T1200 160V220H0Z" fill="${p.h[1]}"/>`;
+ for(let i=0;i<9;i++)s+=pn(r()*1200,88+r()*34,.5+r()*.5,p.pc);
+ if(p.tr)for(let i=0;i<4;i++)s+=tree(80+i*300+r()*120,172+r()*10,.8+r()*.4,p.tr,'#5a3a3a');
+ s+=(p.mid||'')+`<path d="M0 198Q300 164 620 196T1200 188V220H0Z" fill="${p.h[2]}"/>`;
+ for(let i=0;i<4;i++)s+=bush(r()*1200,206+r()*8,.8+r()*.5,p.bc);
+ for(let i=0;i<(p.nf||9);i++)s+=flower(r()*1200,214+r()*5,.9+r()*.6,p.pe[i%p.pe.length],p.st);
+ for(let i=0;i<3;i++)s+=fern(150+i*430+r()*120,216,.9+r()*.4,p.st);
+ for(let i=0;i<12;i++)s+=grass(r()*1200,218,.8+r()*.6,p.gc);
+ s+=cbird(170+r()*80,196,1,p.bd,1,p.bb)+cbird(620+r()*80,191,.9,p.bd,-1,p.bb)+cbird(980+r()*90,194,1.1,p.bd,1,p.bb);
+ if(p.bf)for(let i=0;i<3;i++)s+=butter(200+r()*800,150+r()*40,p.bf);
+ return `<svg class="deco" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${s}</svg>`}
+const wave=(c)=>`<path d="M470 168C560 168 610 190 640 215S720 220 760 220H520C470 205 440 190 470 168Z" fill="#F9DBD6" stroke="#fff" stroke-width="2"/><path class="wv" d="M520 190C560 195 580 205 600 214M590 200C620 205 640 212 660 218" stroke="${c}" stroke-width="3" fill="none"/>`;
+const reeds=(c)=>[300,330,880,910].map((x,i)=>`<g class="sway"><path d="M${x} 214V${160+i*6}" stroke="${c}" stroke-width="3"/><ellipse cx="${x}" cy="${156+i*6}" rx="5" ry="14" fill="#5a3a3a"/></g>`).join('');
+const peaks=`<path d="M0 120L110 40 200 100 330 20 470 110 600 50 740 120 900 30 1040 110 1200 60V220H0Z" fill="#A9B59E"/><path d="M330 20L300 52 322 46 340 58 360 48Z M900 30L872 62 892 56 910 68 930 58Z M110 40L90 62 108 58 124 66Z" fill="#fff"/>`;
+const DEC={
+min:{p:{h:['#A9B59E','#7A9668','#5A7549'],pc:'#34502A',tr:'#34502A',bc:'#34502A',pe:['#E4707A','#fff','#F4B8B8'],st:'#34502A',gc:'#34502A',bd:'#34502A',bb:'#F4B8B8',bf:'#E4707A'},top:flock('#34502A',46,18)+flock('#E4707A',58,50,4),seed:11},
+ia:{p:{h:['#5A7549','#7A9668','#A9B59E'],pc:'#A9B59E',bc:'#5A7549',pe:['#F4B8B8','#F9DBD6'],st:'#A9B59E',gc:'#F9DBD6',bd:'#F9CCC6',bb:'#E4707A'},top:`<circle cx="1050" cy="52" r="34" fill="#F9DBD6"/><circle cx="1062" cy="46" r="30" fill="#34502A"/>`+flock('#F9CCC6',50,20),seed:23},
+ley:{p:{h:['#A9B59E','#7A9668','#34502A'],pc:'#34502A',mid:wave('#E4707A'),bc:'#1F3318',pe:['#fff','#E4707A'],st:'#34502A',gc:'#1F3318',bd:'#1F3318',bb:'#F9DBD6',bf:'#fff',tr:'#5A7549',extra:reeds('#34502A')},top:flock('#1F3318',40,16)+flock('#fff',62,52,4),seed:37},
+macro:{p:{h:['#7A9668','#34502A','#1F3318'],pc:'#A9B59E',back:peaks,bc:'#34502A',pe:['#F4B8B8','#F9CCC6'],st:'#A9B59E',gc:'#A9B59E',bd:'#F9DBD6',bb:'#E4707A'},top:`<g class="drift" style="--d:34s"><path d="M0 40C20 26 40 26 60 40 80 26 100 26 120 40 100 34 80 36 60 48 40 36 20 34 0 40Z" fill="#1F3318"/></g>`+flock('#F9DBD6',52,60,4),seed:41},
+hall:{p:{h:['#A9B59E','#7A9668','#5A7549'],pc:'#34502A',tr:'#7A9668',bc:'#34502A',pe:['#E4707A','#F4B8B8','#fff','#E4707A'],nf:18,st:'#34502A',gc:'#34502A',bd:'#E4707A',bb:'#F9DBD6',bf:'#E4707A'},top:flock('#34502A',44,14)+flock('#E4707A',56,48),seed:53},
+datos:{p:{h:['#34502A','#5A7549','#7A9668'],pc:'#5A7549',bc:'#5A7549',pe:['#F4B8B8','#F9DBD6'],st:'#A9B59E',gc:'#A9B59E',bd:'#F4B8B8',bb:'#F9DBD6'},top:[...Array(14)].map((_,i)=>`<circle cx="${(i*89+30)%1180}" cy="${(i*47)%90+14}" r="${i%3+1}" fill="#F9DBD6"/>`).join('')+flock('#F4B8B8',48,30,5),seed:67}};
+function decorate(){for(const [id,d] of Object.entries(DEC)){const el=document.getElementById(id);if(!el)continue;let sv=scene(d.p,d.seed);if(d.p.extra)sv=sv.replace('</svg>',d.p.extra+'</svg>');el.insertAdjacentHTML('afterbegin',sv+`<svg class="deco-top" viewBox="0 0 1200 120" preserveAspectRatio="xMidYMin slice" aria-hidden="true">${d.top}</svg>`)}
+ const L=document.querySelector('.land');const r=RN(5);let h='';
+ [90,260,470,520,760,830,1010,1130].forEach(x=>h+=grass(x,252,1,'#1F3318'));[150,980].forEach((x,i)=>h+=fern(x,254,1.1,'#34502A'));
+ h+=bush(440,246,1,'#34502A')+bush(940,244,1.1,'#5A7549');[700,1060,50].forEach((x,i)=>h+=flower(x,254,1.1,'#E4707A','#34502A'));
+ h+=cbird(448,214,1,'#E4707A',1,'#F9DBD6')+cbird(950,208,1,'#34502A',-1,'#F4B8B8')+cbird(158,190,.9,'#7a3a44',1,'#F9DBD6')+flock('#1F3318',36,30,7)+flock('#E4707A',52,70,5)+butter(330,200,'#fff')+butter(840,205,'#fff');
+ L.insertAdjacentHTML('beforeend',h)}
+
+const seen=new Set(),io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');seen.add(e.target.id);io.unobserve(e.target)}}),{threshold:.15});
+function reveal(el){if(seen.has(el.id))requestAnimationFrame(()=>requestAnimationFrame(()=>el.classList.add('in')));else io.observe(el)}
+const tip=document.createElement('div');tip.id='tip';tip.setAttribute('role','tooltip');document.body.appendChild(tip);
+document.addEventListener('mousemove',e=>{const t=e.target.closest&&e.target.closest('[data-tip]');if(!t||!t.dataset.tip){tip.style.opacity=0;return}tip.innerHTML=t.dataset.tip;tip.style.opacity=1;tip.style.left=Math.max(6,Math.min(innerWidth-260,e.clientX+14))+'px';tip.style.top=(e.clientY+18)+'px'});
+document.addEventListener('focusin',e=>{const t=e.target.closest('[data-tip]');if(t&&t.dataset.tip){const r=t.getBoundingClientRect();tip.innerHTML=t.dataset.tip;tip.style.opacity=1;tip.style.left=Math.max(6,Math.min(innerWidth-260,r.left))+'px';tip.style.top=r.bottom+6+'px'}});
+document.addEventListener('focusout',()=>tip.style.opacity=0);addEventListener('scroll',()=>tip.style.opacity=0,{passive:true});
+const arcGo=e=>{const a=e.target.closest('.arc');if(!a||(e.type==='keydown'&&e.key!=='Enter'&&e.key!==' '))return;e.preventDefault();S.s1=S.s1===a.dataset.arc?null:a.dataset.arc;render()};
+document.addEventListener('click',arcGo);document.addEventListener('keydown',arcGo);
+const CHI={'01':'🌳','02':'📋','03':'⚖️','04':'🦌'};
+function parChart(rk){const X0=56,W=450,Y0=210,H=190,sl=W/rk.length;let ac=0,pts=[],b='',hot=-1;
+ rk.forEach((c,i)=>{ac+=c.sh;const cx=X0+sl*i+sl/2,h=c.sh/100*H,y=Y0-ac/100*H;if(hot<0&&ac>=80)hot=i;pts.push([cx,y,ac]);
+ b+=`<g class="pbg"><rect class="pb" data-tip="<b>${c.nom}</b><br>Participación: ${p2(c.sh)}<br>Acumulado: ${p2(ac)}" x="${cx-32}" y="${Y0-h}" width="64" height="${h}" rx="10" fill="url(#pat${+c.cod})" stroke="#1F3318" stroke-width="1.6" style="--dl:${i*150}ms"/></g><text x="${cx}" y="${Y0-h+18}" text-anchor="middle" font-size="12" font-weight="700" fill="#fff" stroke="#1F3318" stroke-width="3" paint-order="stroke" pointer-events="none">${p2(c.sh)}</text><text x="${cx}" y="${Y0+17}" text-anchor="middle" font-size="12" fill="currentColor">${CHI[c.cod]} Cap. ${c.cod}</text>`});
+ const grid=[0,20,40,60,80,100].map(v=>`<line x1="${X0}" x2="${X0+W}" y1="${Y0-v/100*H}" y2="${Y0-v/100*H}" stroke="currentColor" opacity="${v==80?0:.15}"/><text x="${X0-6}" y="${Y0-v/100*H+4}" text-anchor="end" font-size="11" fill="currentColor">${v}%</text>`).join('');
+ const line=pts.map((p,i)=>(i?'L':'M')+p[0]+' '+p[1]).join(''),area=line+`L${pts[pts.length-1][0]} ${Y0}L${pts[0][0]} ${Y0}Z`;
+ return `<svg viewBox="0 0 520 240" role="img" aria-label="Gráfico de Pareto: participación por capítulo, acumulado y línea del 80 %" style="width:100%;max-width:660px;display:block;margin:8px auto;color:var(--ink)">${grid}<line x1="${X0}" x2="${X0+W}" y1="${Y0-.8*H}" y2="${Y0-.8*H}" stroke="#E4707A" stroke-width="2" stroke-dasharray="6 5"/><text x="${X0+W}" y="${Y0-.8*H-5}" text-anchor="end" font-size="11" font-weight="700" fill="#b03a4a">80 %</text>${b}<path class="pa" d="${area}" fill="url(#ga)"/><path class="pl" pathLength="1" d="${line}" fill="none" stroke="#E4707A" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>${pts.map((p,i)=>`${i===hot?`<circle class="ping" cx="${p[0]}" cy="${p[1]}" r="8"/><text x="${p[0]}" y="${p[1]-14}" text-anchor="middle" font-size="11" font-weight="700" fill="#b03a4a">¡supera el 80 %!</text>`:''}<circle class="pd" tabindex="0" data-tip="<b>Acumulado ${i+1} cap.</b><br>${p2(p[2])}" cx="${p[0]}" cy="${p[1]}" r="7" fill="#fff" stroke="#E4707A" stroke-width="3.5" style="--dl:${600+i*150}ms"/>`).join('')}</svg>`}
+function rateInit(){$('#rateRows').innerHTML='<div class="gg">'+Object.keys(LEY).map(k=>`<div class="gauge" id="rt${k}" role="button" tabindex="0" data-cap="${k}" aria-label="Seleccionar capítulo ${k}"><svg viewBox="0 0 200 140" aria-hidden="true"><path d="M8 110A92 92 0 0 1 192 110" fill="none" stroke="currentColor" stroke-opacity=".4" stroke-width="5" stroke-dasharray="1.5 6" class="gout"/><path d="M20 110A80 80 0 0 1 180 110" pathLength="100" fill="none" stroke="#F9DBD6" stroke-width="20" stroke-linecap="round"/><path class="gfill" d="M20 110A80 80 0 0 1 180 110" pathLength="100" fill="none" stroke="url(#gg)" stroke-width="20" stroke-linecap="round"/><g class="m75"><line x1="100" y1="12" x2="100" y2="46" stroke="#b03a4a" stroke-width="4"/></g><g class="mmeta"><path d="M92 4L108 4L100 20Z" fill="currentColor"/></g><g class="gneedle"><path d="M100 110L96.5 52L100 34L103.5 52Z" fill="currentColor"/></g><circle cx="100" cy="110" r="9" fill="currentColor"/><circle cx="100" cy="110" r="3.5" fill="#F4B8B8"/><text x="100" y="135" text-anchor="middle" class="gtx"></text></svg><div class="gl"><b>${CHI[k]} ${k} ${short(CAP[k].nom)}</b><span></span></div></div>`).join('')+'</div>';
+ const go=e=>{const b=e.target.closest('[data-cap]');if(!b||(e.type==='keydown'&&e.key!=='Enter'&&e.key!==' '))return;e.preventDefault();S.lc=b.dataset.cap;$('#lc').value=S.lc;meta()};$('#rateRows').onclick=go;$('#rateRows').onkeydown=go;reveal($('#rateChart'));
+ $('#escChart').innerHTML=`<div class="eg"><span>Pagos actuales</span><div class="et"><i id="eA" class="c1"></i><b id="eAv"></b></div></div><div class="eg"><span>Meta</span><div class="et"><i id="eT" class="c4"></i><b id="eTv"></b></div></div><p class="dnum">Δ pagos hacia la meta: <output id="dnum"></output></p><div class="edw"><svg id="eDon" viewBox="0 0 120 120" role="img" aria-label="Reparto del cambio de pagos por tipo de gasto"><circle r="46" cx="60" cy="60" fill="none" stroke="#F9DBD6" stroke-width="22"/>${[1,2,3,4].map(i=>`<circle class="ed" id="s${i}" r="46" cx="60" cy="60" fill="none" stroke="url(#pat${i})" stroke-width="22" pathLength="100" transform="rotate(-90 60 60)"/>`).join('')}<text x="60" y="57" text-anchor="middle" font-size="9" fill="currentColor">Δ pagos</text><text x="60" y="71" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor" id="eDt"></text></svg><ul class="note" id="eL" style="list-style:none;padding:0"></ul></div>`}
+function updRate(){Object.keys(LEY).forEach(k=>{const c=CAP[k],r=document.getElementById('rt'+k);if(!r)return;const rt=Math.min(100,c.rate);r.style.setProperty('--r',rt);r.style.setProperty('--na',(rt*1.8-90)+'deg');r.style.setProperty('--ma',(Math.min(100,S.pct)*1.8-90)+'deg');r.querySelector('.gtx').textContent=p2(c.rate);r.querySelector('.gl span').textContent=`Meta ${p2(S.pct)} · vs meta ${pp(c.rate-S.pct)} · vs 75 % ${pp(c.rate-75)}`;r.dataset.tip=`<b>${c.nom}</b><br>Tasa: ${p2(c.rate)}<br>vs 75 %: ${pp(c.rate-75)}<br>vs meta: ${pp(c.rate-S.pct)}`;r.classList.toggle('sel',k===S.lc);r.setAttribute('aria-pressed',k===S.lc)})}
+function updEsc(df,c){const ley=LEY[S.lc].g*1000,tg=ley*S.pct/100,mx=Math.max(c.pagos,tg,1),g=LEY[S.lc].gas,T=g.reduce((a,b)=>a+b,0);
+ $('#eA').style.width=c.pagos/mx*100+'%';$('#eT').style.width=tg/mx*100+'%';$('#eAv').textContent=mm(c.pagos);$('#eTv').textContent=mm(tg);
+ const sh=[(g[0]+g[1]+g[2])/T,g[3]/T,g[5]/T,(g[4]+g[6])/T],nm=['Compras y personal','Transferencias','Inversión','Financieras'];let cum=0;
+ sh.forEach((s,i)=>{const e=$('#s'+(i+1));e.style.strokeDasharray=`${s*100} 100`;e.style.strokeDashoffset=-cum*100;cum+=s});
+ $('#eDt').textContent=mm(Math.abs(df));$('#eL').innerHTML=sh.map((s,i)=>`<li><span class="sw c${i+1}"></span> ${nm[i]}: ${df<0?'−':'+'}${mm(Math.abs(df)*s)} (${p2(s*100)})</li>`).join('');animNum($('#dnum'),df)}
+let BP=null;
+function packBubbles(){const list=cmpSort(A.areas,['sum',-1]),max=list[0].sum,W=640,H=330,P={},pl=[];
+ list.forEach((a,i)=>{const r=Math.max(11,118*Math.sqrt(a.sum/max));let x=190,y=165;if(i>0){let ang=i*2.4,d=118+r+8;for(let k=0;k<4000;k++){x=190+Math.cos(ang)*d*1.45;y=165+Math.sin(ang)*d;if(x>r+4&&x<W-r-4&&y>r+4&&y<H-r-4&&pl.every(p=>Math.hypot(p.x-x,p.y-y)>p.r+r+5))break;ang+=.3;d+=.5}}pl.push({x,y,r});P[a.area]={x,y,r}});return P}
+function bubbles(f2){if(!BP)BP=packBubbles();const ids=new Set(f2.map(r=>r.area));
+ $('#bub').innerHTML=cmpSort(A.areas,['sum',-1]).map((r,i)=>{const p=BP[r.area],on=ids.has(r.area),sel=S.s2===r.area;
+ return `<g class="bb${on?'':' off'}" style="--fd:${3+(i%5)*.7}s;--fl:${(i%2?1:-1)*(4+i%4*2)}px;animation-delay:${-i*.4}s"><g class="bp" style="--dl:${i*60}ms" data-a="${r.area}" tabindex="${on?0:-1}" role="button" aria-label="Área ${r.nombre_area}: ${p2(r.sh)}" data-tip="<b>${r.nombre_area}</b><br>Pagos: $${n(r.sum)}<br>Participación en A: ${p2(r.sh)}<br>Transacciones: ${n(r.count)}"><circle cx="${p.x}" cy="${p.y}" r="${p.r}" fill="url(#pat${i%4+1})" stroke="${sel?'#E4707A':'#fff'}" stroke-width="${sel?6:2.5}"/>${sel?`<circle class="ping" cx="${p.x}" cy="${p.y}" r="${p.r}"/>`:''}${i===0?`<text x="${p.x}" y="${p.y-4}" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" stroke="#1F3318" stroke-width="4" paint-order="stroke">OFICINA CENTRAL</text><text x="${p.x}" y="${p.y+16}" text-anchor="middle" font-size="14" font-weight="700" fill="#fff" stroke="#1F3318" stroke-width="4" paint-order="stroke">${p2(r.sh)}</text>`:p.r>=14?`<text x="${p.x}" y="${p.y+4}" text-anchor="middle" font-size="10" font-weight="700" fill="#fff" stroke="#1F3318" stroke-width="3" paint-order="stroke">${r.area}</text>`:''}</g></g>`}).join('');
+ if(!$('#bubbleCard').classList.contains('in'))reveal($('#bubbleCard'))}
+const bubGo=e=>{const g=e.target.closest('.bp');if(!g||(e.type==='keydown'&&e.key!=='Enter'&&e.key!==' '))return;e.preventDefault();S.s2=S.s2===g.dataset.a?null:g.dataset.a;render()};
+document.addEventListener('click',bubGo);document.addEventListener('keydown',bubGo);
+const M1=()=>{let x=0;return `<svg class="mini" viewBox="0 0 240 34" role="img" aria-label="Participación de cada capítulo en una barra">${cmpSort(caps,['pagos',-1]).map((c,i)=>{const w=c.sh/100*240,s=`<rect class="m" x="${x}" y="2" width="${w}" height="30" fill="url(#pat${+c.cod})" stroke="#1F3318" style="--dl:${i*200}ms" data-tip="${c.nom}: ${p2(c.sh)}"/>`;x+=w;return s}).join('')}</svg>`};
+const M2=()=>`<svg class="mini" viewBox="0 0 240 70" role="img" aria-label="Oficina Central: ${p2(dom.sh)} de los pagos de A"><circle cx="40" cy="35" r="24" fill="none" stroke="#F9DBD6" stroke-width="14"/><circle class="mr" cx="40" cy="35" r="24" fill="none" stroke="url(#pat1)" stroke-width="14" pathLength="100" transform="rotate(-90 40 35)" style="--l:${dom.sh}"/><text x="40" y="39" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">${Math.round(dom.sh)}%</text><text x="80" y="32" font-size="12" font-weight="700" fill="currentColor">Oficina Central</text><text x="80" y="48" font-size="11" fill="currentColor">${p2(dom.sh)} de los pagos de A</text></svg>`;
+const M3=()=>`<svg class="mini" viewBox="0 0 240 92" role="img" aria-label="Tasa de pagos por capítulo frente al 75 %">${Object.keys(LEY).map((k,i)=>{const r=CAP[k].rate,h=r/100*60,x=24+i*52;return `<rect class="mv" x="${x}" y="${72-h}" width="36" height="${h}" rx="5" fill="url(#pat${i+1})" stroke="#1F3318" style="--dl:${i*150}ms" data-tip="${CAP[k].nom}: ${p2(r)}"/><text x="${x+18}" y="${68-h}" text-anchor="middle" font-size="9" font-weight="700" fill="currentColor">${r.toFixed(0)}%</text><text x="${x+18}" y="86" text-anchor="middle" font-size="9" fill="currentColor">${k}</text>`}).join('')}<line x1="8" x2="232" y1="27" y2="27" stroke="#b03a4a" stroke-dasharray="5 4" stroke-width="2"/><text x="232" y="22" text-anchor="end" font-size="9" fill="#b03a4a" font-weight="700">75 %</text></svg>`;
+
+function animNum(o,to){const from=o._v||0;o._v=to;const fmt=v=>(v<0?'−$':'+$')+n(Math.abs(v));if(matchMedia('(prefers-reduced-motion:reduce)').matches){o.textContent=fmt(to);return}const t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/700),e=1-Math.pow(1-p,3);o.textContent=fmt(from+(to-from)*e);if(p<1)requestAnimationFrame(f)})(t0)}
+
+
+init();decorate();
+</script></body></html>
